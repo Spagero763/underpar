@@ -1,0 +1,1923 @@
+{
+  "builtAt": "2026-12-14T05:31:08.770Z",
+  "epoch": 1114,
+  "files": [
+    "coingecko-series.json",
+    "pool-candles.json",
+    "replay-anthropic.json",
+    "replay-spacex.json",
+    "ledger.json",
+    "issuer-plan.json",
+    "hedge.json",
+    "openai-wrappers.json",
+    "holders.json",
+    "checks.json"
+  ],
+  "headlines": [
+    {
+      "key": "anthropic.locked.2026-11-18",
+      "label": "Anthropic PreStocks per share, 18 Nov 2026 00:00 UTC",
+      "value": 96.38,
+      "unit": "usd",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, anthropic-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:18:54.339Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.locked.2026-11-19",
+      "label": "Anthropic PreStocks per share, 19 Nov 2026 00:00 UTC",
+      "value": 85.5,
+      "unit": "usd",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, anthropic-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:18:54.339Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.locked.2026-11-20",
+      "label": "Anthropic PreStocks per share, 20 Nov 2026 00:00 UTC",
+      "value": 54.19,
+      "unit": "usd",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, anthropic-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:18:54.339Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.listingDayChangePct",
+      "label": "Anthropic PreStocks, 00:00 UTC 19 Nov to 00:00 UTC 20 Nov 2026",
+      "value": -36.6,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, anthropic-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:18:54.339Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.underPar.2026-11-19",
+      "label": "Anthropic PreStocks under the public share token before the session, 19 Nov 2026",
+      "value": 17.3,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, anthropic-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:18:54.339Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, anthropic-xstock",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-xstock/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:10.038Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.underPar.2026-11-20",
+      "label": "Anthropic PreStocks under the public share token, 20 Nov 2026",
+      "value": 42.4,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, anthropic-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:18:54.339Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, anthropic-xstock",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-xstock/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:10.038Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.median.2026-11",
+      "label": "Anthropic median gap, Nov 2026 (12 days)",
+      "value": 29.5,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, anthropic-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:18:54.339Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, anthropic-xstock",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-xstock/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:10.038Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.median.2026-12",
+      "label": "Anthropic median gap, Dec 2026 (14 days)",
+      "value": 33.2,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, anthropic-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:18:54.339Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, anthropic-xstock",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-xstock/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:10.038Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.locked.2026-06-10.source",
+      "label": "SpaceX PreStocks as CoinGecko reports it on 10 Jun 2026, before the split",
+      "value": 678.91,
+      "unit": "usd",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        }
+      ],
+      "briefValue": 678.9
+    },
+    {
+      "key": "spacex.locked.2026-06-10",
+      "label": "SpaceX PreStocks per share-equivalent on 10 Jun 2026, split applied by us",
+      "value": 135.78,
+      "unit": "usd",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.locked.2026-06-11",
+      "label": "SpaceX PreStocks per share on 11 Jun 2026",
+      "value": 142.49,
+      "unit": "usd",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.underPar.2026-06-12",
+      "label": "SpaceX PreStocks under the public share token before the session, 12 Jun 2026",
+      "value": 19.2,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.underPar.2026-06-13",
+      "label": "SpaceX PreStocks under the public share token, 13 Jun 2026",
+      "value": 35.3,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.median.2026-06",
+      "label": "SpaceX median gap, Jun 2026 (19 days)",
+      "value": 33.1,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.median.2026-07",
+      "label": "SpaceX median gap, Jul 2026 (31 days)",
+      "value": 28.5,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.median.2026-08",
+      "label": "SpaceX median gap, Aug 2026 (31 days)",
+      "value": 24.8,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.median.2026-09",
+      "label": "SpaceX median gap, Sep 2026 (30 days)",
+      "value": 21.3,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.median.2026-10",
+      "label": "SpaceX median gap, Oct 2026 (31 days)",
+      "value": 19.6,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.median.2026-11",
+      "label": "SpaceX median gap, Nov 2026 (30 days)",
+      "value": 20.1,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.median.2026-12",
+      "label": "SpaceX median gap, Dec 2026 (14 days)",
+      "value": 16.7,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.underPar.2026-12-08",
+      "label": "SpaceX gap on 8 Dec 2026",
+      "value": 17.6,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.underPar.2026-12-12",
+      "label": "SpaceX gap on 12 Dec 2026, the day the issuer says 67% of the backing unlocked",
+      "value": 16.1,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.underPar.2026-12-14",
+      "label": "SpaceX gap on 14 Dec 2026 00:00 UTC",
+      "value": 17.1,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ],
+      "briefValue": 17
+    },
+    {
+      "key": "spacex.hedged.median",
+      "label": "SpaceX: long the token, short the share, held to 14 Dec 2026, before funding and fees; median over 18 start days (13 to 30 Jun 2026)",
+      "value": 20.4,
+      "unit": "pts",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.hedged.min",
+      "label": "SpaceX: long the token, short the share, held to 14 Dec 2026, before funding and fees; worst start day",
+      "value": 7.1,
+      "unit": "pts",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.hedged.max",
+      "label": "SpaceX: long the token, short the share, held to 14 Dec 2026, before funding and fees; best start day",
+      "value": 25.4,
+      "unit": "pts",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.hedged.positiveStarts",
+      "label": "SpaceX: long the token, short the share, held to 14 Dec 2026, before funding and fees; start days that ended ahead, of 18",
+      "value": 18,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:26.125Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.hedged.median",
+      "label": "Anthropic: long the token, short the share, held to 14 Dec 2026, before funding and fees; median over 11 start days (20 to 30 Nov 2026)",
+      "value": -7.5,
+      "unit": "pts",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, anthropic-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:18:54.339Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, anthropic-xstock",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-xstock/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:10.038Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.hedged.min",
+      "label": "Anthropic: long the token, short the share, held to 14 Dec 2026, before funding and fees; worst start day",
+      "value": -12.1,
+      "unit": "pts",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, anthropic-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:18:54.339Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, anthropic-xstock",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-xstock/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:10.038Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.hedged.max",
+      "label": "Anthropic: long the token, short the share, held to 14 Dec 2026, before funding and fees; best start day",
+      "value": 19.9,
+      "unit": "pts",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, anthropic-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:18:54.339Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, anthropic-xstock",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-xstock/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:10.038Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.hedged.positiveStarts",
+      "label": "Anthropic: long the token, short the share, held to 14 Dec 2026, before funding and fees; start days that ended ahead, of 11",
+      "value": 1,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, anthropic-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:18:54.339Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, anthropic-xstock",
+          "url": "https://api.coingecko.com/api/v3/coins/anthropic-xstock/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:10.038Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.publicSeries.maxDivergencePct",
+      "label": "Largest daily difference between SPCX (Backpack) and SpaceX xStock over 186 days",
+      "value": 0.48,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, spacex-xstocks",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-xstocks/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:42.165Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, spacex-backpack-securities",
+          "url": "https://api.coingecko.com/api/v3/coins/spacex-backpack-securities/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:19:58.234Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.quote.oneShareEq",
+      "label": "One Anthropic share-equivalent sells for this many public shares (Jupiter, fees netted)",
+      "value": 0.669975,
+      "unit": "ratio",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=100000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:14.713Z",
+          "attribution": "jupiter"
+        }
+      ],
+      "briefValue": 0.659372
+    },
+    {
+      "key": "anthropic.quote.underParPct",
+      "label": "Anthropic: executable gap to par on Jupiter's best route",
+      "value": 33,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=100000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:14.713Z",
+          "attribution": "jupiter"
+        }
+      ],
+      "briefValue": 34.1
+    },
+    {
+      "key": "anthropic.pool.oneShareEq",
+      "label": "One Anthropic share-equivalent sold straight into the conversion pool, in public shares",
+      "value": 0.659375,
+      "unit": "ratio",
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts, pool state",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:26:23.200Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"2HmUEB8WXgoC797RPh97the6tnJcpp7kHxpQjZRFTdkv\"],{\"encoding\":\"base64\",\"commitment\":\"confirmed\"}]}"
+        }
+      ],
+      "briefValue": 0.659372
+    },
+    {
+      "key": "anthropic.pool.underParPct",
+      "label": "Anthropic: gap to par in the conversion pool",
+      "value": 34.1,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts, pool state",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:26:23.200Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"2HmUEB8WXgoC797RPh97the6tnJcpp7kHxpQjZRFTdkv\"],{\"encoding\":\"base64\",\"commitment\":\"confirmed\"}]}"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.transferFeeBps",
+      "label": "Anthropic PreStocks transfer fee in force at epoch 1114",
+      "value": 100,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:22:32.032Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\"],{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+        },
+        {
+          "label": "Solana RPC getEpochInfo",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:22:30.076Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getEpochInfo\",\"params\":[]}"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.multiplier",
+      "label": "Anthropic PreStocks multiplier in force",
+      "value": 10,
+      "unit": "ratio",
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:22:32.032Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\"],{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+        },
+        {
+          "label": "Solana RPC getEpochInfo",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:22:30.076Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getEpochInfo\",\"params\":[]}"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.plan.zeroDate",
+      "label": "Anthropic: date the issuer's plan reaches a 0% mark discount",
+      "value": "2027-05-27",
+      "unit": "date",
+      "sources": [
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "anthropic.plan.conversionCostPct",
+      "label": "Anthropic: the issuer's stated cost of converting",
+      "value": 5,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "PreStocks Anthropic page script, FAQ \"Do the discounts on the chart include fees?\"",
+          "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+          "fetchedAt": "2026-12-14T05:25:08.492Z",
+          "attribution": "issuer"
+        }
+      ],
+      "briefValue": "unstated"
+    },
+    {
+      "key": "anthropic.plan.netRatioAtPlanEnd",
+      "label": "Anthropic: public shares a holder nets per share-equivalent when the plan ends",
+      "value": 0.95,
+      "unit": "ratio",
+      "sources": [
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+      ],
+      "briefValue": 1
+    },
+    {
+      "key": "anthropic.plan.conversionDeadline",
+      "label": "Anthropic: last day the issuer promises liquidity at 1:1 (its estimate)",
+      "value": "2027-08-17",
+      "unit": "date",
+      "sources": [
+        { "label": "PreStocks Anthropic page, FAQ on conversion, deadline and fees", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "anthropic.plan.markDiscountPct",
+      "label": "Anthropic: the issuer's mark discount in force",
+      "value": 27.1,
+      "unit": "pct",
+      "sources": [
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "anthropic.plan.planGapPct",
+      "label": "Anthropic: mark discount plus the conversion cost",
+      "value": 32.1,
+      "unit": "pct",
+      "sources": [
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "anthropic.plan.marketMinusPlanPts",
+      "label": "Anthropic: best-route gap minus the plan (positive: the market pays less than the plan)",
+      "value": 0.9,
+      "unit": "pts",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=100000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:14.713Z",
+          "attribution": "jupiter"
+        },
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "anthropic.plan.poolMinusPlanPts",
+      "label": "Anthropic: conversion pool gap minus the plan",
+      "value": 2,
+      "unit": "pts",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=100000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:14.713Z",
+          "attribution": "jupiter"
+        },
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "anthropic.plan.nextStep",
+      "label": "Anthropic: next step of the plan, to a 25.7% mark discount",
+      "value": "2026-12-31",
+      "unit": "date",
+      "sources": [
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "anthropic.plan.track.days",
+      "label": "Anthropic: daily closes of the conversion pool under the step in force (10 Dec 2026 to 14 Dec 2026)",
+      "value": 5,
+      "unit": "count",
+      "sources": [
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "anthropic.plan.track.narrowerThanPlan",
+      "label": "Anthropic: of those, closes at a narrower gap than the plan",
+      "value": 0,
+      "unit": "count",
+      "sources": [
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "anthropic.plan.track.widerThanPlan",
+      "label": "Anthropic: of those, closes at a wider gap than the plan",
+      "value": 5,
+      "unit": "count",
+      "sources": [
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "anthropic.buyer.entryRatio",
+      "label": "Anthropic: public shares paid per share-equivalent bought, $1,000 (Jupiter, fees netted)",
+      "value": 0.6729,
+      "unit": "ratio",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&outputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&amount=8526906&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:21.719Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.buyer.planReturnPct",
+      "label": "Anthropic: gain against the public share if bought today and converted when the plan ends",
+      "value": 41.2,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&outputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&amount=8526906&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:21.719Z",
+          "attribution": "jupiter"
+        },
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "anthropic.daysToPlanEnd",
+      "label": "Anthropic: days from the snapshot to the plan's end",
+      "value": 164,
+      "unit": "count",
+      "sources": [
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "anthropic.lockedCapUsd",
+      "label": "Anthropic PreStocks: share-equivalents outstanding times the per-share price",
+      "value": 3949600,
+      "unit": "usd",
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:22:32.032Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\"],{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+        },
+        {
+          "label": "Solana RPC getEpochInfo",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:22:30.076Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getEpochInfo\",\"params\":[]}"
+        },
+        {
+          "label": "CoinGecko /coins/markets, 10 ids",
+          "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=anthropic-prestocks-2,anthropic-xstock,spacex-prestocks-2,spacex-xstocks,spacex-backpack-securities,openai-prestocks-2,openai-republic-pre-ipo,openai-tessera-pre-ipo,openai-ondo-private-market-note,openai-gate-pre-ipo&per_page=250&page=1",
+          "fetchedAt": "2026-12-14T05:22:32.839Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.ownersWithBalance",
+      "label": "Anthropic PreStocks owners holding more than zero",
+      "value": 112227,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "Solana RPC getProgramAccounts, every token account of the mint",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:25:49.640Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getProgramAccounts\",\"params\":[\"TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb\",{\"encoding\":\"base64\",\"dataSlice\":{\"offset\":32,\"length\":40},\"filters\":[{\"memcmp\":{\"offset\":0,\"bytes\":\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\"}}]}]}"
+        }
+      ],
+      "briefValue": 112000
+    },
+    {
+      "key": "anthropic.ownersUsd100",
+      "label": "Anthropic PreStocks owners holding $100 or more",
+      "value": 1145,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "Solana RPC getProgramAccounts, every token account of the mint",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:25:49.640Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getProgramAccounts\",\"params\":[\"TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb\",{\"encoding\":\"base64\",\"dataSlice\":{\"offset\":32,\"length\":40},\"filters\":[{\"memcmp\":{\"offset\":0,\"bytes\":\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\"}}]}]}"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.ownersUsd1000",
+      "label": "Anthropic PreStocks owners holding $1,000 or more",
+      "value": 231,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "Solana RPC getProgramAccounts, every token account of the mint",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:25:49.640Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getProgramAccounts\",\"params\":[\"TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb\",{\"encoding\":\"base64\",\"dataSlice\":{\"offset\":32,\"length\":40},\"filters\":[{\"memcmp\":{\"offset\":0,\"bytes\":\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\"}}]}]}"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.top10Pct",
+      "label": "Anthropic PreStocks: share of supply held by the ten largest owners",
+      "value": 55.52,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Solana RPC getProgramAccounts, every token account of the mint",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:25:49.640Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getProgramAccounts\",\"params\":[\"TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb\",{\"encoding\":\"base64\",\"dataSlice\":{\"offset\":32,\"length\":40},\"filters\":[{\"memcmp\":{\"offset\":0,\"bytes\":\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\"}}]}]}"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.roundTrip.usd100",
+      "label": "Anthropic: cost of buying $100 and selling it straight back",
+      "value": 0.51,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=100000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:14.713Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.roundTrip.usd1000",
+      "label": "Anthropic: cost of buying $1,000 and selling it straight back",
+      "value": 1.05,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=100000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:14.713Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.roundTrip.usd10000",
+      "label": "Anthropic: cost of buying $10,000 and selling it straight back",
+      "value": 1.88,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=100000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:14.713Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.impact.sell.usd100",
+      "label": "Anthropic: price impact of a $100 sell, after the transfer fee and pool fee",
+      "value": -1.52,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=125345115&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:17.214Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.impact.buy.usd100",
+      "label": "Anthropic: price impact of a $100 buy, after the transfer fee and pool fee",
+      "value": 0,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&outputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&amount=852690&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:18.726Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.impact.sell.usd1000",
+      "label": "Anthropic: price impact of a $1,000 sell, after the transfer fee and pool fee",
+      "value": -0.97,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=1253451155&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:20.209Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.impact.buy.usd1000",
+      "label": "Anthropic: price impact of a $1,000 buy, after the transfer fee and pool fee",
+      "value": 0,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&outputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&amount=8526906&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:21.719Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.impact.sell.usd10000",
+      "label": "Anthropic: price impact of a $10,000 sell, after the transfer fee and pool fee",
+      "value": -0.13,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=12534511555&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:23.248Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.impact.buy.usd10000",
+      "label": "Anthropic: price impact of a $10,000 buy, after the transfer fee and pool fee",
+      "value": 0,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&outputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&amount=85269065&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:24.740Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.perp.venues",
+      "label": "Anthropic: perpetual markets listed by CoinGecko",
+      "value": 63,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "CoinGecko /derivatives, anthropic and spacex, page 1",
+          "url": "https://api.coingecko.com/api/v3/derivatives?rwa_ids=anthropic,spacex&per_page=100&page=1",
+          "fetchedAt": "2026-12-14T05:25:15.626Z",
+          "attribution": "coingecko"
+        }
+      ],
+      "briefValue": 62
+    },
+    {
+      "key": "anthropic.perp.openInterestUsd",
+      "label": "Anthropic: open interest across those markets",
+      "value": 1369911594,
+      "unit": "usd",
+      "sources": [
+        {
+          "label": "CoinGecko /derivatives, anthropic and spacex, page 1",
+          "url": "https://api.coingecko.com/api/v3/derivatives?rwa_ids=anthropic,spacex&per_page=100&page=1",
+          "fetchedAt": "2026-12-14T05:25:15.626Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.perp.solanaOpenInterestUsd",
+      "label": "Anthropic: open interest on Solana venues",
+      "value": 2530143,
+      "unit": "usd",
+      "sources": [
+        {
+          "label": "CoinGecko /derivatives, anthropic and spacex, page 1",
+          "url": "https://api.coingecko.com/api/v3/derivatives?rwa_ids=anthropic,spacex&per_page=100&page=1",
+          "fetchedAt": "2026-12-14T05:25:15.626Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.funding.hyperliquid.shortAnnualPct",
+      "label": "Anthropic: what a short received per year on Hyperliquid over the last 481 hours (negative: paid)",
+      "value": -9.2,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Hyperliquid fundingHistory, xyz:ANT",
+          "url": "https://api.hyperliquid.xyz/info",
+          "fetchedAt": "2026-12-14T05:31:15.109Z",
+          "attribution": "hyperliquid",
+          "method": "POST",
+          "body": "{\"type\":\"fundingHistory\",\"coin\":\"xyz:ANT\",\"startTime\":1795496400000}"
+        }
+      ],
+      "briefValue": -5.9
+    },
+    {
+      "key": "anthropic.funding.binance.shortAnnualPct",
+      "label": "Anthropic: what a short received per year on Binance over the last 480 hours (negative: paid)",
+      "value": -11.9,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Binance futures fundingRate, ANTUSDT",
+          "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ANTUSDT&startTime=1795496400000&limit=1000",
+          "fetchedAt": "2026-12-14T05:31:15.206Z",
+          "attribution": "binance"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.triggerOrderRefused",
+      "label": "Jupiter trigger order for Anthropic PreStocks",
+      "value": "refused: unable to validate create order request: Mint Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw has transfer fee",
+      "unit": "text",
+      "sources": [
+        {
+          "label": "Jupiter trigger createOrder (build only)",
+          "url": "https://lite-api.jup.ag/trigger/v1/createOrder",
+          "fetchedAt": "2026-12-14T05:26:22.050Z",
+          "attribution": "jupiter",
+          "method": "POST",
+          "body": "{\"inputMint\":\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"outputMint\":\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"maker\":\"1nc1nerator11111111111111111111111111111111\",\"payer\":\"1nc1nerator11111111111111111111111111111111\",\"params\":{\"makingAmount\":\"100000000\",\"takingAmount\":\"970000\"},\"computeUnitPrice\":\"auto\"}"
+        }
+      ]
+    },
+    {
+      "key": "anthropic.quoteNetsTransferFee",
+      "label": "Anthropic: Jupiter quote includes the transfer fee",
+      "value": "yes",
+      "unit": "text",
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts, pool state",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:26:23.200Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"2HmUEB8WXgoC797RPh97the6tnJcpp7kHxpQjZRFTdkv\"],{\"encoding\":\"base64\",\"commitment\":\"confirmed\"}]}"
+        },
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=100000000&slippageBps=50&onlyDirectRoutes=true",
+          "fetchedAt": "2026-12-14T05:26:24.449Z",
+          "attribution": "jupiter"
+        },
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&outputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&amount=1000000&slippageBps=50&onlyDirectRoutes=true",
+          "fetchedAt": "2026-12-14T05:26:25.935Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.quote.oneShareEq",
+      "label": "One SpaceX share-equivalent sells for this many public shares (Jupiter, fees netted)",
+      "value": 0.830369,
+      "unit": "ratio",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=200000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:26.207Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.quote.underParPct",
+      "label": "SpaceX: executable gap to par on Jupiter's best route",
+      "value": 17,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=200000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:26.207Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.pool.oneShareEq",
+      "label": "One SpaceX share-equivalent sold straight into the conversion pool, in public shares",
+      "value": 0.830468,
+      "unit": "ratio",
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts, pool state",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:26:28.112Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"hPepu6zAuzJfFZshUWhsiPqG4LFe1FhHsd9gbQy45nE\"],{\"encoding\":\"base64\",\"commitment\":\"confirmed\"}]}"
+        }
+      ],
+      "briefValue": 0.830369
+    },
+    {
+      "key": "spacex.pool.underParPct",
+      "label": "SpaceX: gap to par in the conversion pool",
+      "value": 17,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts, pool state",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:26:28.112Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"hPepu6zAuzJfFZshUWhsiPqG4LFe1FhHsd9gbQy45nE\"],{\"encoding\":\"base64\",\"commitment\":\"confirmed\"}]}"
+        }
+      ]
+    },
+    {
+      "key": "spacex.transferFeeBps",
+      "label": "SpaceX PreStocks transfer fee in force at epoch 1114",
+      "value": 100,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:22:32.032Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\"],{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+        },
+        {
+          "label": "Solana RPC getEpochInfo",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:22:30.076Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getEpochInfo\",\"params\":[]}"
+        }
+      ]
+    },
+    {
+      "key": "spacex.multiplier",
+      "label": "SpaceX PreStocks multiplier in force",
+      "value": 5,
+      "unit": "ratio",
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:22:32.032Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\"],{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+        },
+        {
+          "label": "Solana RPC getEpochInfo",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:22:30.076Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getEpochInfo\",\"params\":[]}"
+        }
+      ]
+    },
+    {
+      "key": "spacex.plan.zeroDate",
+      "label": "SpaceX: date the issuer's plan reaches a 0% mark discount",
+      "value": "2027-02-19",
+      "unit": "date",
+      "sources": [
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+      ],
+      "briefValue": "Dec 2026 (67%) and 2 Feb 2027 (33%)"
+    },
+    {
+      "key": "spacex.plan.conversionCostPct",
+      "label": "SpaceX: the issuer's stated cost of converting",
+      "value": 5,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "PreStocks SpaceX page script, FAQ \"Do the discounts on the chart include fees?\"",
+          "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+          "fetchedAt": "2026-12-14T05:25:08.492Z",
+          "attribution": "issuer"
+        }
+      ],
+      "briefValue": "unstated"
+    },
+    {
+      "key": "spacex.plan.netRatioAtPlanEnd",
+      "label": "SpaceX: public shares a holder nets per share-equivalent when the plan ends",
+      "value": 0.95,
+      "unit": "ratio",
+      "sources": [
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+      ],
+      "briefValue": 1
+    },
+    {
+      "key": "spacex.plan.conversionDeadline",
+      "label": "SpaceX: last day the issuer promises liquidity at 1:1",
+      "value": "2027-05-02",
+      "unit": "date",
+      "sources": [
+        { "label": "PreStocks SpaceX page, FAQ on conversion, deadline and fees", "url": "https://prestocks.com/spacex", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "spacex.plan.markDiscountPct",
+      "label": "SpaceX: the issuer's mark discount in force",
+      "value": 14.6,
+      "unit": "pct",
+      "sources": [
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "spacex.plan.planGapPct",
+      "label": "SpaceX: mark discount plus the conversion cost",
+      "value": 19.6,
+      "unit": "pct",
+      "sources": [
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "spacex.plan.marketMinusPlanPts",
+      "label": "SpaceX: best-route gap minus the plan (positive: the market pays less than the plan)",
+      "value": -2.6,
+      "unit": "pts",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=200000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:26.207Z",
+          "attribution": "jupiter"
+        },
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "spacex.plan.poolMinusPlanPts",
+      "label": "SpaceX: conversion pool gap minus the plan",
+      "value": -2.6,
+      "unit": "pts",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=200000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:26.207Z",
+          "attribution": "jupiter"
+        },
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "spacex.plan.nextStep",
+      "label": "SpaceX: next step of the plan, to a 12.1% mark discount",
+      "value": "2026-12-18",
+      "unit": "date",
+      "sources": [
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "spacex.plan.track.days",
+      "label": "SpaceX: daily closes of the conversion pool under the step in force (27 Nov 2026 to 13 Dec 2026)",
+      "value": 17,
+      "unit": "count",
+      "sources": [
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "spacex.plan.track.narrowerThanPlan",
+      "label": "SpaceX: of those, closes at a narrower gap than the plan",
+      "value": 17,
+      "unit": "count",
+      "sources": [
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "spacex.plan.track.widerThanPlan",
+      "label": "SpaceX: of those, closes at a wider gap than the plan",
+      "value": 0,
+      "unit": "count",
+      "sources": [
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "spacex.buyer.entryRatio",
+      "label": "SpaceX: public shares paid per share-equivalent bought, $1,000 (Jupiter, fees netted)",
+      "value": 0.8484,
+      "unit": "ratio",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&outputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&amount=6934020&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:33.728Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.buyer.planReturnPct",
+      "label": "SpaceX: gain against the public share if bought today and converted when the plan ends",
+      "value": 12,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&outputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&amount=6934020&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:33.728Z",
+          "attribution": "jupiter"
+        },
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "spacex.daysToPlanEnd",
+      "label": "SpaceX: days from the snapshot to the plan's end",
+      "value": 67,
+      "unit": "count",
+      "sources": [
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+      ]
+    },
+    {
+      "key": "spacex.lockedCapUsd",
+      "label": "SpaceX PreStocks: share-equivalents outstanding times the per-share price",
+      "value": 4378264,
+      "unit": "usd",
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:22:32.032Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\"],{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+        },
+        {
+          "label": "Solana RPC getEpochInfo",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:22:30.076Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getEpochInfo\",\"params\":[]}"
+        },
+        {
+          "label": "CoinGecko /coins/markets, 10 ids",
+          "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=anthropic-prestocks-2,anthropic-xstock,spacex-prestocks-2,spacex-xstocks,spacex-backpack-securities,openai-prestocks-2,openai-republic-pre-ipo,openai-tessera-pre-ipo,openai-ondo-private-market-note,openai-gate-pre-ipo&per_page=250&page=1",
+          "fetchedAt": "2026-12-14T05:22:32.839Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.ownersWithBalance",
+      "label": "SpaceX PreStocks owners holding more than zero",
+      "value": 9296,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "Solana RPC getProgramAccounts, every token account of the mint",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:26:19.954Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getProgramAccounts\",\"params\":[\"TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb\",{\"encoding\":\"base64\",\"dataSlice\":{\"offset\":32,\"length\":40},\"filters\":[{\"memcmp\":{\"offset\":0,\"bytes\":\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\"}}]}]}"
+        }
+      ]
+    },
+    {
+      "key": "spacex.ownersUsd100",
+      "label": "SpaceX PreStocks owners holding $100 or more",
+      "value": 695,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "Solana RPC getProgramAccounts, every token account of the mint",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:26:19.954Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getProgramAccounts\",\"params\":[\"TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb\",{\"encoding\":\"base64\",\"dataSlice\":{\"offset\":32,\"length\":40},\"filters\":[{\"memcmp\":{\"offset\":0,\"bytes\":\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\"}}]}]}"
+        }
+      ]
+    },
+    {
+      "key": "spacex.ownersUsd1000",
+      "label": "SpaceX PreStocks owners holding $1,000 or more",
+      "value": 205,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "Solana RPC getProgramAccounts, every token account of the mint",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:26:19.954Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getProgramAccounts\",\"params\":[\"TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb\",{\"encoding\":\"base64\",\"dataSlice\":{\"offset\":32,\"length\":40},\"filters\":[{\"memcmp\":{\"offset\":0,\"bytes\":\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\"}}]}]}"
+        }
+      ]
+    },
+    {
+      "key": "spacex.top10Pct",
+      "label": "SpaceX PreStocks: share of supply held by the ten largest owners",
+      "value": 52.54,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Solana RPC getProgramAccounts, every token account of the mint",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:26:19.954Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getProgramAccounts\",\"params\":[\"TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb\",{\"encoding\":\"base64\",\"dataSlice\":{\"offset\":32,\"length\":40},\"filters\":[{\"memcmp\":{\"offset\":0,\"bytes\":\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\"}}]}]}"
+        }
+      ]
+    },
+    {
+      "key": "spacex.roundTrip.usd100",
+      "label": "SpaceX: cost of buying $100 and selling it straight back",
+      "value": 2.02,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=200000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:26.207Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.roundTrip.usd1000",
+      "label": "SpaceX: cost of buying $1,000 and selling it straight back",
+      "value": 2.22,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=200000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:26.207Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.roundTrip.usd10000",
+      "label": "SpaceX: cost of buying $10,000 and selling it straight back",
+      "value": 4.02,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=200000000&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:26.207Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.impact.sell.usd100",
+      "label": "SpaceX: price impact of a $100 sell, after the transfer fee and pool fee",
+      "value": 0.01,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=169027807&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:29.221Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.impact.buy.usd100",
+      "label": "SpaceX: price impact of a $100 buy, after the transfer fee and pool fee",
+      "value": 0,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&outputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&amount=693402&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:30.725Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.impact.sell.usd1000",
+      "label": "SpaceX: price impact of a $1,000 sell, after the transfer fee and pool fee",
+      "value": 0.11,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=1690278078&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:32.235Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.impact.buy.usd1000",
+      "label": "SpaceX: price impact of a $1,000 buy, after the transfer fee and pool fee",
+      "value": 0.11,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&outputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&amount=6934020&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:33.728Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.impact.sell.usd10000",
+      "label": "SpaceX: price impact of a $10,000 sell, after the transfer fee and pool fee",
+      "value": 1.14,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=16902780785&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:35.244Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.impact.buy.usd10000",
+      "label": "SpaceX: price impact of a $10,000 buy, after the transfer fee and pool fee",
+      "value": 0.93,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&outputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&amount=69340202&slippageBps=50",
+          "fetchedAt": "2026-12-14T05:23:36.735Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "spacex.perp.venues",
+      "label": "SpaceX: perpetual markets listed by CoinGecko",
+      "value": 66,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "CoinGecko /derivatives, anthropic and spacex, page 1",
+          "url": "https://api.coingecko.com/api/v3/derivatives?rwa_ids=anthropic,spacex&per_page=100&page=1",
+          "fetchedAt": "2026-12-14T05:25:15.626Z",
+          "attribution": "coingecko"
+        }
+      ],
+      "briefValue": 67
+    },
+    {
+      "key": "spacex.perp.openInterestUsd",
+      "label": "SpaceX: open interest across those markets",
+      "value": 579477821,
+      "unit": "usd",
+      "sources": [
+        {
+          "label": "CoinGecko /derivatives, anthropic and spacex, page 1",
+          "url": "https://api.coingecko.com/api/v3/derivatives?rwa_ids=anthropic,spacex&per_page=100&page=1",
+          "fetchedAt": "2026-12-14T05:25:15.626Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.perp.solanaOpenInterestUsd",
+      "label": "SpaceX: open interest on Solana venues",
+      "value": 371958,
+      "unit": "usd",
+      "sources": [
+        {
+          "label": "CoinGecko /derivatives, anthropic and spacex, page 1",
+          "url": "https://api.coingecko.com/api/v3/derivatives?rwa_ids=anthropic,spacex&per_page=100&page=1",
+          "fetchedAt": "2026-12-14T05:25:15.626Z",
+          "attribution": "coingecko"
+        }
+      ]
+    },
+    {
+      "key": "spacex.funding.hyperliquid.shortAnnualPct",
+      "label": "SpaceX: what a short received per year on Hyperliquid over the last 481 hours (negative: paid)",
+      "value": 3.7,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Hyperliquid fundingHistory, xyz:SPCX",
+          "url": "https://api.hyperliquid.xyz/info",
+          "fetchedAt": "2026-12-14T05:31:15.991Z",
+          "attribution": "hyperliquid",
+          "method": "POST",
+          "body": "{\"type\":\"fundingHistory\",\"coin\":\"xyz:SPCX\",\"startTime\":1795496400000}"
+        }
+      ],
+      "briefValue": 5.2
+    },
+    {
+      "key": "spacex.funding.binance.shortAnnualPct",
+      "label": "SpaceX: what a short received per year on Binance over the last 480 hours (negative: paid)",
+      "value": -2.4,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "Binance futures fundingRate, SPCXUSDT",
+          "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SPCXUSDT&startTime=1795496400000&limit=1000",
+          "fetchedAt": "2026-12-14T05:31:15.630Z",
+          "attribution": "binance"
+        }
+      ]
+    },
+    {
+      "key": "spacex.triggerOrderRefused",
+      "label": "Jupiter trigger order for SpaceX PreStocks",
+      "value": "refused: unable to validate create order request: Mint PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh has transfer fee",
+      "unit": "text",
+      "sources": [
+        {
+          "label": "Jupiter trigger createOrder (build only)",
+          "url": "https://lite-api.jup.ag/trigger/v1/createOrder",
+          "fetchedAt": "2026-12-14T05:26:27.487Z",
+          "attribution": "jupiter",
+          "method": "POST",
+          "body": "{\"inputMint\":\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"outputMint\":\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\",\"maker\":\"1nc1nerator11111111111111111111111111111111\",\"payer\":\"1nc1nerator11111111111111111111111111111111\",\"params\":{\"makingAmount\":\"200000000\",\"takingAmount\":\"970000\"},\"computeUnitPrice\":\"auto\"}"
+        }
+      ]
+    },
+    {
+      "key": "spacex.quoteNetsTransferFee",
+      "label": "SpaceX: Jupiter quote includes the transfer fee",
+      "value": "yes",
+      "unit": "text",
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts, pool state",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:26:28.112Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"hPepu6zAuzJfFZshUWhsiPqG4LFe1FhHsd9gbQy45nE\"],{\"encoding\":\"base64\",\"commitment\":\"confirmed\"}]}"
+        },
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=200000000&slippageBps=50&onlyDirectRoutes=true",
+          "fetchedAt": "2026-12-14T05:26:28.950Z",
+          "attribution": "jupiter"
+        },
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&outputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&amount=1000000&slippageBps=50&onlyDirectRoutes=true",
+          "fetchedAt": "2026-12-14T05:26:30.474Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    {
+      "key": "openai.medianSpreadPct",
+      "label": "OpenAI wrappers: median gap between dearest and cheapest over 171 days",
+      "value": 31.6,
+      "unit": "pct",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, openai-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/openai-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:20:14.620Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, openai-republic-pre-ipo",
+          "url": "https://api.coingecko.com/api/v3/coins/openai-republic-pre-ipo/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:20:30.068Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, openai-tessera-pre-ipo",
+          "url": "https://api.coingecko.com/api/v3/coins/openai-tessera-pre-ipo/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:20:46.184Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, openai-ondo-private-market-note",
+          "url": "https://api.coingecko.com/api/v3/coins/openai-ondo-private-market-note/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:21:02.229Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, openai-gate-pre-ipo",
+          "url": "https://api.coingecko.com/api/v3/coins/openai-gate-pre-ipo/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:21:18.148Z",
+          "attribution": "coingecko"
+        }
+      ],
+      "briefValue": 32
+    },
+    {
+      "key": "openai.daysCounted",
+      "label": "OpenAI wrappers: days with at least three priced",
+      "value": 171,
+      "unit": "count",
+      "sources": [
+        {
+          "label": "CoinGecko market_chart, openai-prestocks-2",
+          "url": "https://api.coingecko.com/api/v3/coins/openai-prestocks-2/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:20:14.620Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, openai-republic-pre-ipo",
+          "url": "https://api.coingecko.com/api/v3/coins/openai-republic-pre-ipo/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:20:30.068Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, openai-tessera-pre-ipo",
+          "url": "https://api.coingecko.com/api/v3/coins/openai-tessera-pre-ipo/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:20:46.184Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, openai-ondo-private-market-note",
+          "url": "https://api.coingecko.com/api/v3/coins/openai-ondo-private-market-note/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:21:02.229Z",
+          "attribution": "coingecko"
+        },
+        {
+          "label": "CoinGecko market_chart, openai-gate-pre-ipo",
+          "url": "https://api.coingecko.com/api/v3/coins/openai-gate-pre-ipo/market_chart?vs_currency=usd&days=365&interval=daily",
+          "fetchedAt": "2026-12-14T05:21:18.148Z",
+          "attribution": "coingecko"
+        }
+      ]
+    }
+  ]
+}

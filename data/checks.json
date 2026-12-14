@@ -1,0 +1,190 @@
+{
+  "builtAt": "2026-12-14T05:31:08.770Z",
+  "refusal": {
+    "anthropic": {
+      "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+      "company": "anthropic",
+      "refused": true,
+      "httpStatus": 500,
+      "message": "unable to validate create order request: Mint Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw has transfer fee",
+      "code": 2,
+      "control": { "accepted": true, "httpStatus": 200, "hasTransaction": true },
+      "makerUsed": "1nc1nerator11111111111111111111111111111111",
+      "source": {
+        "label": "Jupiter trigger createOrder (build only)",
+        "url": "https://lite-api.jup.ag/trigger/v1/createOrder",
+        "fetchedAt": "2026-12-14T05:26:22.050Z",
+        "attribution": "jupiter",
+        "method": "POST",
+        "body": "{\"inputMint\":\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"outputMint\":\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"maker\":\"1nc1nerator11111111111111111111111111111111\",\"payer\":\"1nc1nerator11111111111111111111111111111111\",\"params\":{\"makingAmount\":\"100000000\",\"takingAmount\":\"970000\"},\"computeUnitPrice\":\"auto\"}"
+      }
+    },
+    "spacex": {
+      "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+      "company": "spacex",
+      "refused": true,
+      "httpStatus": 500,
+      "message": "unable to validate create order request: Mint PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh has transfer fee",
+      "code": 2,
+      "control": { "accepted": true, "httpStatus": 200, "hasTransaction": true },
+      "makerUsed": "1nc1nerator11111111111111111111111111111111",
+      "source": {
+        "label": "Jupiter trigger createOrder (build only)",
+        "url": "https://lite-api.jup.ag/trigger/v1/createOrder",
+        "fetchedAt": "2026-12-14T05:26:27.487Z",
+        "attribution": "jupiter",
+        "method": "POST",
+        "body": "{\"inputMint\":\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"outputMint\":\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\",\"maker\":\"1nc1nerator11111111111111111111111111111111\",\"payer\":\"1nc1nerator11111111111111111111111111111111\",\"params\":{\"makingAmount\":\"200000000\",\"takingAmount\":\"970000\"},\"computeUnitPrice\":\"auto\"}"
+      }
+    }
+  },
+  "feeNetting": {
+    "anthropic": {
+      "company": "anthropic",
+      "spotRatioOfPar": 0.6661020271845818,
+      "poolFeeBps": 1,
+      "transferFeeBps": 100,
+      "sellQuoted": 0.659374,
+      "sellIfNetted": 0.6593750628120447,
+      "sellIfNotNetted": 0.6660354169818633,
+      "buyQuoted": 0.6728976586115502,
+      "buyIfNetted": 0.6728976202515017,
+      "buyIfNotNetted": 0.6661686440489867,
+      "nets": true,
+      "poolSlot": 481292251,
+      "quoteSlot": 481292259,
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts, pool state",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:26:23.200Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"2HmUEB8WXgoC797RPh97the6tnJcpp7kHxpQjZRFTdkv\"],{\"encoding\":\"base64\",\"commitment\":\"confirmed\"}]}"
+        },
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=100000000&slippageBps=50&onlyDirectRoutes=true",
+          "fetchedAt": "2026-12-14T05:26:24.449Z",
+          "attribution": "jupiter"
+        },
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&outputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&amount=1000000&slippageBps=50&onlyDirectRoutes=true",
+          "fetchedAt": "2026-12-14T05:26:25.935Z",
+          "attribution": "jupiter"
+        }
+      ]
+    },
+    "spacex": {
+      "company": "spacex",
+      "spotRatioOfPar": 0.8389409493674017,
+      "poolFeeBps": 1,
+      "transferFeeBps": 100,
+      "sellQuoted": 0.830369,
+      "sellIfNetted": 0.8304684847197403,
+      "sellIfNotNetted": 0.838857055272465,
+      "buyQuoted": 0.8476234129199872,
+      "buyIfNetted": 0.8474998503561484,
+      "buyIfNotNetted": 0.8390248518525869,
+      "nets": true,
+      "poolSlot": 481292274,
+      "quoteSlot": 481292279,
+      "sources": [
+        {
+          "label": "Solana RPC getMultipleAccounts, pool state",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-14T05:26:28.112Z",
+          "attribution": "solana-rpc",
+          "method": "POST",
+          "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"hPepu6zAuzJfFZshUWhsiPqG4LFe1FhHsd9gbQy45nE\"],{\"encoding\":\"base64\",\"commitment\":\"confirmed\"}]}"
+        },
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=200000000&slippageBps=50&onlyDirectRoutes=true",
+          "fetchedAt": "2026-12-14T05:26:28.950Z",
+          "attribution": "jupiter"
+        },
+        {
+          "label": "Jupiter quote",
+          "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&outputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&amount=1000000&slippageBps=50&onlyDirectRoutes=true",
+          "fetchedAt": "2026-12-14T05:26:30.474Z",
+          "attribution": "jupiter"
+        }
+      ]
+    }
+  },
+  "defaultWallet": {
+    "address": "2Vjndc9gXQsFJCxnroUVRMErqK8a1v8Azs1Qz6ftCitW",
+    "why": "An ordinary wallet whose only Token-2022 accounts are the two locked tokens. Not an exchange, a pool or the issuer.",
+    "check": {
+      "address": "2Vjndc9gXQsFJCxnroUVRMErqK8a1v8Azs1Qz6ftCitW",
+      "valid": true,
+      "holdings": [
+        {
+          "company": "anthropic",
+          "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+          "tokenAccounts": ["Cr6ZokLG1D8rzeBTh2tpPWTfuwYnjH3EYW1xwcDazPy2"],
+          "raw": "4818795303",
+          "shareEq": 48.18795303,
+          "exitRatioOfPar": 0.6618768383903689,
+          "valueAtExitUsd": 3734.65867465085,
+          "valueAtParUsd": 5642.52812310707,
+          "differenceUsd": 1907.8694484562202,
+          "publicUsdPerShare": 117.094165,
+          "frozen": false
+        },
+        {
+          "company": "spacex",
+          "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+          "tokenAccounts": ["5dMeq5RiXJaRtj47pkKv2JqLWqTpPo4dV2BZdHX8rKJu"],
+          "raw": "2286685235",
+          "shareEq": 11.433426175000001,
+          "exitRatioOfPar": 0.8291972025611999,
+          "valueAtExitUsd": 1368.1179325749051,
+          "valueAtParUsd": 1649.9307141281986,
+          "differenceUsd": 281.81278155329346,
+          "publicUsdPerShare": 144.307637,
+          "frozen": false
+        }
+      ],
+      "totalAtExitUsd": 5102.7766072257555,
+      "totalAtParUsd": 7292.458837235269,
+      "note": null
+    },
+    "sources": [
+      {
+        "label": "Solana RPC getTokenAccountsByOwner",
+        "url": "https://api.mainnet-beta.solana.com",
+        "fetchedAt": "2026-12-14T05:26:30.642Z",
+        "attribution": "solana-rpc",
+        "method": "POST",
+        "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getTokenAccountsByOwner\",\"params\":[\"2Vjndc9gXQsFJCxnroUVRMErqK8a1v8Azs1Qz6ftCitW\",{\"programId\":\"TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb\"},{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+      },
+      {
+        "label": "Jupiter quote",
+        "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=4818795303&slippageBps=50",
+        "fetchedAt": "2026-12-14T05:26:31.961Z",
+        "attribution": "jupiter"
+      },
+      {
+        "label": "Jupiter quote",
+        "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1000000&slippageBps=50",
+        "fetchedAt": "2026-12-14T05:26:33.580Z",
+        "attribution": "jupiter"
+      },
+      {
+        "label": "Jupiter quote",
+        "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=2286685235&slippageBps=50",
+        "fetchedAt": "2026-12-14T05:26:34.956Z",
+        "attribution": "jupiter"
+      },
+      {
+        "label": "Jupiter quote",
+        "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1000000&slippageBps=50",
+        "fetchedAt": "2026-12-14T05:26:36.455Z",
+        "attribution": "jupiter"
+      }
+    ]
+  }
+}

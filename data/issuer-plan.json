@@ -1,0 +1,462 @@
+{
+  "builtAt": "2026-12-14T05:31:08.770Z",
+  "note": "The issuer publishes the step in force and the steps ahead, never the steps behind. readings keeps each version this build has seen, so a history accrues from the first build on.",
+  "plans": {
+    "anthropic": {
+      "company": "anthropic",
+      "page": "https://prestocks.com/anthropic",
+      "steps": [
+        { "date": "2026-12-14", "markDiscountPct": 27.1 },
+        { "date": "2026-12-31", "markDiscountPct": 25.7 },
+        { "date": "2027-01-21", "markDiscountPct": 23.1 },
+        { "date": "2027-02-11", "markDiscountPct": 19.3 },
+        { "date": "2027-03-04", "markDiscountPct": 14.6 },
+        { "date": "2027-03-25", "markDiscountPct": 10.1 },
+        { "date": "2027-04-15", "markDiscountPct": 6.4 },
+        { "date": "2027-05-06", "markDiscountPct": 3.3 },
+        { "date": "2027-05-27", "markDiscountPct": 0 }
+      ],
+      "stepSpacingDays": 21,
+      "inForceSince": "2026-12-10",
+      "unlockGroups": [
+        {
+          "date": "2027-01-15",
+          "backingPct": 12,
+          "status": "expected",
+          "note": "Date the issuer expects to receive this part of the backing shares. It is an estimate and depends on when Anthropic reports full-year 2026 results.",
+          "source": { "label": "PreStocks Anthropic page, FAQ \"Why does the discount continue until 27 May 2027?\"", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+        },
+        {
+          "date": "2027-02-12",
+          "backingPct": 14,
+          "status": "expected",
+          "note": "Date the issuer expects to receive this part of the backing shares. It is an estimate and depends on when Anthropic reports full-year 2026 results.",
+          "source": { "label": "PreStocks Anthropic page, FAQ \"Why does the discount continue until 27 May 2027?\"", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+        },
+        {
+          "date": "2027-03-01",
+          "backingPct": 22,
+          "status": "expected",
+          "note": "Date the issuer expects to receive this part of the backing shares. It is an estimate and depends on when Anthropic reports full-year 2026 results.",
+          "source": { "label": "PreStocks Anthropic page, FAQ \"Why does the discount continue until 27 May 2027?\"", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+        },
+        {
+          "date": "2027-03-29",
+          "backingPct": 19,
+          "status": "expected",
+          "note": "Date the issuer expects to receive this part of the backing shares. It is an estimate and depends on when Anthropic reports full-year 2026 results.",
+          "source": { "label": "PreStocks Anthropic page, FAQ \"Why does the discount continue until 27 May 2027?\"", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+        },
+        {
+          "date": "2027-04-26",
+          "backingPct": 19,
+          "status": "expected",
+          "note": "Date the issuer expects to receive this part of the backing shares. It is an estimate and depends on when Anthropic reports full-year 2026 results.",
+          "source": { "label": "PreStocks Anthropic page, FAQ \"Why does the discount continue until 27 May 2027?\"", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+        },
+        {
+          "date": "2027-05-27",
+          "backingPct": 14,
+          "status": "expected",
+          "note": "Date the issuer expects to receive this part of the backing shares. It is an estimate and depends on when Anthropic reports full-year 2026 results.",
+          "source": { "label": "PreStocks Anthropic page, FAQ \"Why does the discount continue until 27 May 2027?\"", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+        }
+      ],
+      "lastLockupEndDate": "2027-05-17",
+      "lastLockupIsEstimate": true,
+      "zeroDate": "2027-05-27",
+      "conversionDeadline": "2027-08-17",
+      "deadlineIsEstimate": true,
+      "conversionCostPct": 5,
+      "netRatioAtPlanEnd": 0.95,
+      "quotes": [
+        {
+          "key": "cost",
+          "question": "Do the discounts on the chart include fees?",
+          "text": "No. The percentages are before fees. Converting costs 5% on top of the discount, inclusive of the transfer fee and pool fee. The prices in brackets already include that cost.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks Anthropic page script, FAQ \"Do the discounts on the chart include fees?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "convert",
+          "question": "How do I convert?",
+          "text": "Simply sell Anthropic PreStocks tokens into ANT (the public stock token), or any other token, before the conversion deadline. No KYC required.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks Anthropic page script, FAQ \"How do I convert?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "markDiscount",
+          "question": "What is the mark discount?",
+          "text": "The discount to the Anthropic stock price at which official conversion liquidity is provided.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks Anthropic page script, FAQ \"What is the mark discount?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "aboveOrBelowMark",
+          "question": "Can Anthropic PreStocks trade above the mark discount price?",
+          "text": "Yes. Buyers may pay a higher price to frontrun an expected narrowing of the mark discount, or if they think the mark discount underprices Anthropic PreStocks. Price can also trade below the mark discount price if all the conversion liquidity at the mark discount is exhausted.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks Anthropic page script, FAQ \"Can Anthropic PreStocks trade above the mark discount price?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "stepDates",
+          "question": "Why does the mark discount change on the dates shown?",
+          "text": "The dates shown are not unlock dates. The mark discount is updated roughly every 3 weeks from the IPO. The onchain conversion liquidity ratio is updated around the same time. It is not reset more often than that. Between updates, the mark discount stays the same.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks Anthropic page script, FAQ \"Why does the mark discount change on the dates shown?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "unlockVsDistribution",
+          "question": "How is an unlock date different from a distribution date?",
+          "text": "An unlock is not the day those shares can be offered as conversion liquidity. Unlocks are often grouped together by GPs before distribution, rather than distributed after each unlock. After that, there is a distribution delay, which is outside PreStocks' control.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks Anthropic page script, FAQ \"How is an unlock date different from a distribution date?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "afterDeadline",
+          "question": "What happens after the conversion deadline?",
+          "text": "After that, Anthropic PreStocks do not expire, but 1:1 conversion liquidity into the public stock token (ANT) is no longer guaranteed, so a conversion may be at a discount above 0%, before fees.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks Anthropic page script, FAQ \"What happens after the conversion deadline?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "parTerms",
+          "question": "When do Anthropic PreStocks convert 1:1 into the public stock token?",
+          "text": "Once the underlying shares are fully unlocked and received, conversion liquidity is provided at a 0% discount, which is 1:1 into the public stock token (ANT), before fees. ANT is the public stock token issued by Sunrise. Liquidity at 1:1 is guaranteed until three months after the last unlock. That unlock is estimated at 17 May 2027, so the deadline is estimated at 17 August 2027 UTC and may be earlier. After the conversion deadline, the discount may be above 0%.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks Anthropic page script, FAQ \"When do Anthropic PreStocks convert 1:1 into the public stock token?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "whyContinues",
+          "question": "Why does the discount continue until 27 May 2027?",
+          "text": "The Anthropic shares backing these PreStocks unlock in stages, and those unlocks are expected to be received in groups rather than after each unlock. Until a more specific split is known, the whole book is on that plan. The first 12% is expected on 15 January 2027. The rest is expected in groups of 14% on 12 February 2027, 22% on 1 March 2027, 19% on 29 March 2027, 19% on 26 April 2027, and 14% on 27 May 2027. The mark discount narrows as each group is received, so on this estimate it continues until 27 May 2027. An earlier last unlock would bring that forward.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks Anthropic page script, FAQ \"Why does the discount continue until 27 May 2027?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "canChange",
+          "question": "Can the mark discount change?",
+          "text": "Yes. It is only an estimate and is subject to change. The mark discount can widen if distributions come later than expected, or it can narrow if distributions come earlier than expected. Part of the schedule depends on when Anthropic reports its full-year 2026 results, so it will also be updated once that date is announced.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks Anthropic page script, FAQ \"Can the mark discount change?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        }
+      ],
+      "track": [
+        { "date": "2026-11-20", "poolUnderParPct": 28.186, "impliedDiscountPct": 23.186, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-21", "poolUnderParPct": 30.251, "impliedDiscountPct": 25.251, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-22", "poolUnderParPct": 30.993, "impliedDiscountPct": 25.993, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-23", "poolUnderParPct": 32.06, "impliedDiscountPct": 27.060000000000002, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-24", "poolUnderParPct": 30.34, "impliedDiscountPct": 25.34, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-25", "poolUnderParPct": 29.325, "impliedDiscountPct": 24.325, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-26", "poolUnderParPct": 27.385, "impliedDiscountPct": 22.385, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-27", "poolUnderParPct": 26.027, "impliedDiscountPct": 21.027, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-28", "poolUnderParPct": 28.769, "impliedDiscountPct": 23.769, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-29", "poolUnderParPct": 28.915, "impliedDiscountPct": 23.915, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-30", "poolUnderParPct": 28.954, "impliedDiscountPct": 23.954, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-12-01", "poolUnderParPct": 29.656, "impliedDiscountPct": 24.656, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-12-02", "poolUnderParPct": 28.433, "impliedDiscountPct": 23.433, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-12-03", "poolUnderParPct": 31.647, "impliedDiscountPct": 26.647, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-12-04", "poolUnderParPct": 31.964, "impliedDiscountPct": 26.964, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-12-05", "poolUnderParPct": 33.383, "impliedDiscountPct": 28.383000000000003, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-12-06", "poolUnderParPct": 34.065, "impliedDiscountPct": 29.064999999999998, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-12-07", "poolUnderParPct": 33.383, "impliedDiscountPct": 28.383000000000003, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-12-08", "poolUnderParPct": 34.064, "impliedDiscountPct": 29.064, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-12-09", "poolUnderParPct": 33.384, "impliedDiscountPct": 28.384, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-12-10", "poolUnderParPct": 33.383, "impliedDiscountPct": 28.383000000000003, "markDiscountPct": 27.1, "marketMinusPlanPts": 1.2830000000000013 },
+        { "date": "2026-12-11", "poolUnderParPct": 33.384, "impliedDiscountPct": 28.384, "markDiscountPct": 27.1, "marketMinusPlanPts": 1.283999999999999 },
+        { "date": "2026-12-12", "poolUnderParPct": 33.384, "impliedDiscountPct": 28.384, "markDiscountPct": 27.1, "marketMinusPlanPts": 1.283999999999999 },
+        { "date": "2026-12-13", "poolUnderParPct": 33.384, "impliedDiscountPct": 28.384, "markDiscountPct": 27.1, "marketMinusPlanPts": 1.283999999999999 },
+        { "date": "2026-12-14", "poolUnderParPct": 33.383, "impliedDiscountPct": 28.383000000000003, "markDiscountPct": 27.1, "marketMinusPlanPts": 1.2830000000000013 }
+      ],
+      "trackSummary": { "days": 5, "narrowerThanPlan": 0, "widerThanPlan": 5, "from": "2026-12-10", "to": "2026-12-14", "minPts": 1.2830000000000013, "maxPts": 1.283999999999999 },
+      "sources": [
+        { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" },
+        { "label": "PreStocks Anthropic page, FAQ on conversion, deadline and fees", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+      ]
+    },
+    "spacex": {
+      "company": "spacex",
+      "page": "https://prestocks.com/spacex",
+      "steps": [
+        { "date": "2026-12-14", "markDiscountPct": 14.6 },
+        { "date": "2026-12-18", "markDiscountPct": 12.1 },
+        { "date": "2027-01-08", "markDiscountPct": 8.9 },
+        { "date": "2027-01-29", "markDiscountPct": 5.9 },
+        { "date": "2027-02-19", "markDiscountPct": 0 }
+      ],
+      "stepSpacingDays": 21,
+      "inForceSince": "2026-11-27",
+      "unlockGroups": [
+        {
+          "date": "2026-12-12",
+          "backingPct": 67,
+          "status": "reported",
+          "note": "About 67% of the backing is SpaceX shares, unlocking on 12 December 2026. Unlocked shares still have to be distributed and received before they add conversion liquidity.",
+          "source": { "label": "PreStocks SpaceX page, FAQ \"Why does the discount continue until February 2027?\"", "url": "https://prestocks.com/spacex", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+        },
+        {
+          "date": "2027-02-02",
+          "backingPct": 33,
+          "status": "expected",
+          "note": "About 33% was xAI shares, which became SpaceX shares under a company lock-up until 2 February 2027.",
+          "source": { "label": "PreStocks SpaceX page, FAQ \"Why does the discount continue until February 2027?\"", "url": "https://prestocks.com/spacex", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+        }
+      ],
+      "lastLockupEndDate": "2027-02-02",
+      "lastLockupIsEstimate": false,
+      "zeroDate": "2027-02-19",
+      "conversionDeadline": "2027-05-02",
+      "deadlineIsEstimate": false,
+      "conversionCostPct": 5,
+      "netRatioAtPlanEnd": 0.95,
+      "quotes": [
+        {
+          "key": "cost",
+          "question": "Do the discounts on the chart include fees?",
+          "text": "No. The percentages are before fees. Converting costs 5% on top of the discount, inclusive of the transfer fee and pool fee. The prices in brackets already include that cost.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks SpaceX page script, FAQ \"Do the discounts on the chart include fees?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "convert",
+          "question": "How do I convert?",
+          "text": "Simply sell SpaceX PreStocks tokens into SPCX (the public stock token), or any other token, before the conversion deadline. No KYC required.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks SpaceX page script, FAQ \"How do I convert?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "markDiscount",
+          "question": "What is the mark discount?",
+          "text": "The discount to the SpaceX stock price at which official conversion liquidity is provided.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks SpaceX page script, FAQ \"What is the mark discount?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "aboveOrBelowMark",
+          "question": "Can SpaceX PreStocks trade above the mark discount price?",
+          "text": "Yes. Buyers may pay a higher price to frontrun an expected narrowing of the mark discount, or if they think the mark discount underprices SpaceX PreStocks. Price can also trade below the mark discount price if all the conversion liquidity at the mark discount is exhausted.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks SpaceX page script, FAQ \"Can SpaceX PreStocks trade above the mark discount price?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "stepDates",
+          "question": "Why does the mark discount change on the dates shown?",
+          "text": "The dates shown are not unlock dates. The mark discount is updated roughly every 3 weeks from the IPO. The onchain conversion liquidity ratio is updated around the same time. It is not reset more often than that. Between updates, the mark discount stays the same.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks SpaceX page script, FAQ \"Why does the mark discount change on the dates shown?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "unlockVsDistribution",
+          "question": "How is an unlock date different from a distribution date?",
+          "text": "An unlock is not the day those shares can be offered as conversion liquidity. Unlocks are often grouped together by GPs before distribution, rather than distributed after each unlock. After that, there is a distribution delay, which is outside PreStocks' control.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks SpaceX page script, FAQ \"How is an unlock date different from a distribution date?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "afterDeadline",
+          "question": "What happens after the conversion deadline?",
+          "text": "After that, SpaceX PreStocks do not expire, but 1:1 conversion liquidity into the public stock token (SPCX) is no longer guaranteed, so a conversion may be at a discount above 0%, before fees.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks SpaceX page script, FAQ \"What happens after the conversion deadline?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "parTerms",
+          "question": "When do SpaceX PreStocks convert 1:1 into the public stock token?",
+          "text": "Once the underlying shares are fully unlocked and received, conversion liquidity is provided at a 0% discount, which is 1:1 into the public stock token (SPCX), before fees. SPCX is the public stock token issued by Sunrise. Liquidity at 1:1 is guaranteed until 2 May 2027 UTC, three months after the last unlock on 2 February 2027. After the conversion deadline, the discount may be above 0%.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks SpaceX page script, FAQ \"When do SpaceX PreStocks convert 1:1 into the public stock token?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "whyContinues",
+          "question": "Why does the discount continue until February 2027?",
+          "text": "About 67% of the backing is SpaceX shares, unlocking on 12 December 2026. About 33% was xAI shares, which automatically became SpaceX shares under a company-enforced lockup until 2 February 2027. The mark discount narrows as each part unlocks, so it continues past December.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks SpaceX page script, FAQ \"Why does the discount continue until February 2027?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        },
+        {
+          "key": "canChange",
+          "question": "Can the mark discount change?",
+          "text": "Yes. It is only an estimate and is subject to change. The mark discount can widen if distributions come later than expected, or it can narrow if distributions come earlier than expected.",
+          "verified": true,
+          "source": {
+            "label": "PreStocks SpaceX page script, FAQ \"Can the mark discount change?\"",
+            "url": "https://prestocks.com/_next/static/chunks/app/(app)/%5Bcompany%5D/page-f8e13a19e65c34d6.js",
+            "fetchedAt": "2026-12-14T05:25:08.492Z",
+            "attribution": "issuer"
+          }
+        }
+      ],
+      "track": [
+        { "date": "2026-11-05", "poolUnderParPct": 24.027, "impliedDiscountPct": 19.027, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-06", "poolUnderParPct": 21.239, "impliedDiscountPct": 16.239, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-07", "poolUnderParPct": 21.296, "impliedDiscountPct": 16.296, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-08", "poolUnderParPct": 20.495, "impliedDiscountPct": 15.495000000000001, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-09", "poolUnderParPct": 22.188, "impliedDiscountPct": 17.188, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-10", "poolUnderParPct": 20.697, "impliedDiscountPct": 15.697, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-11", "poolUnderParPct": 20.085, "impliedDiscountPct": 15.085, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-12", "poolUnderParPct": 21.029, "impliedDiscountPct": 16.029, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-13", "poolUnderParPct": 21.104, "impliedDiscountPct": 16.104, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-14", "poolUnderParPct": 21.69, "impliedDiscountPct": 16.69, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-15", "poolUnderParPct": 22.819, "impliedDiscountPct": 17.819, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-16", "poolUnderParPct": 19.89, "impliedDiscountPct": 14.89, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-17", "poolUnderParPct": 20.4, "impliedDiscountPct": 15.399999999999999, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-18", "poolUnderParPct": 20.918, "impliedDiscountPct": 15.918, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-19", "poolUnderParPct": 19.154, "impliedDiscountPct": 14.154, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-20", "poolUnderParPct": 19.277, "impliedDiscountPct": 14.277000000000001, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-21", "poolUnderParPct": 18.49, "impliedDiscountPct": 13.489999999999998, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-22", "poolUnderParPct": 19.577, "impliedDiscountPct": 14.577000000000002, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-23", "poolUnderParPct": 19.443, "impliedDiscountPct": 14.443000000000001, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-24", "poolUnderParPct": 17.759, "impliedDiscountPct": 12.759, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-25", "poolUnderParPct": 16.881, "impliedDiscountPct": 11.881, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-26", "poolUnderParPct": 16.688, "impliedDiscountPct": 11.687999999999999, "markDiscountPct": null, "marketMinusPlanPts": null },
+        { "date": "2026-11-27", "poolUnderParPct": 16.491, "impliedDiscountPct": 11.491, "markDiscountPct": 14.6, "marketMinusPlanPts": -3.1090000000000018 },
+        { "date": "2026-11-28", "poolUnderParPct": 15.953, "impliedDiscountPct": 10.953, "markDiscountPct": 14.6, "marketMinusPlanPts": -3.647000000000002 },
+        { "date": "2026-11-29", "poolUnderParPct": 17.457, "impliedDiscountPct": 12.457, "markDiscountPct": 14.6, "marketMinusPlanPts": -2.1430000000000007 },
+        { "date": "2026-11-30", "poolUnderParPct": 16.597, "impliedDiscountPct": 11.597000000000001, "markDiscountPct": 14.6, "marketMinusPlanPts": -3.003 },
+        { "date": "2026-12-01", "poolUnderParPct": 16.955, "impliedDiscountPct": 11.954999999999998, "markDiscountPct": 14.6, "marketMinusPlanPts": -2.645000000000003 },
+        { "date": "2026-12-02", "poolUnderParPct": 15.321, "impliedDiscountPct": 10.321, "markDiscountPct": 14.6, "marketMinusPlanPts": -4.279000000000002 },
+        { "date": "2026-12-03", "poolUnderParPct": 16.361, "impliedDiscountPct": 11.361, "markDiscountPct": 14.6, "marketMinusPlanPts": -3.2390000000000008 },
+        { "date": "2026-12-04", "poolUnderParPct": 16.358, "impliedDiscountPct": 11.358, "markDiscountPct": 14.6, "marketMinusPlanPts": -3.242000000000001 },
+        { "date": "2026-12-05", "poolUnderParPct": 17.424, "impliedDiscountPct": 12.424, "markDiscountPct": 14.6, "marketMinusPlanPts": -2.176000000000002 },
+        { "date": "2026-12-06", "poolUnderParPct": 17.737, "impliedDiscountPct": 12.736999999999998, "markDiscountPct": 14.6, "marketMinusPlanPts": -1.863000000000003 },
+        { "date": "2026-12-07", "poolUnderParPct": 17.452, "impliedDiscountPct": 12.452000000000002, "markDiscountPct": 14.6, "marketMinusPlanPts": -2.1479999999999997 },
+        { "date": "2026-12-08", "poolUnderParPct": 17.131, "impliedDiscountPct": 12.131, "markDiscountPct": 14.6, "marketMinusPlanPts": -2.469000000000001 },
+        { "date": "2026-12-09", "poolUnderParPct": 16.691, "impliedDiscountPct": 11.690999999999999, "markDiscountPct": 14.6, "marketMinusPlanPts": -2.9090000000000025 },
+        { "date": "2026-12-10", "poolUnderParPct": 16.748, "impliedDiscountPct": 11.748000000000001, "markDiscountPct": 14.6, "marketMinusPlanPts": -2.8520000000000003 },
+        { "date": "2026-12-11", "poolUnderParPct": 16.096, "impliedDiscountPct": 11.096, "markDiscountPct": 14.6, "marketMinusPlanPts": -3.5040000000000013 },
+        { "date": "2026-12-12", "poolUnderParPct": 16.954, "impliedDiscountPct": 11.954, "markDiscountPct": 14.6, "marketMinusPlanPts": -2.646000000000001 },
+        { "date": "2026-12-13", "poolUnderParPct": 17.126, "impliedDiscountPct": 12.126000000000001, "markDiscountPct": 14.6, "marketMinusPlanPts": -2.474 }
+      ],
+      "trackSummary": { "days": 17, "narrowerThanPlan": 17, "widerThanPlan": 0, "from": "2026-11-27", "to": "2026-12-13", "minPts": -4.279000000000002, "maxPts": -1.863000000000003 },
+      "sources": [
+        { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" },
+        { "label": "PreStocks SpaceX page, FAQ on conversion, deadline and fees", "url": "https://prestocks.com/spacex", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+      ]
+    }
+  },
+  "readings": [
+    {
+      "company": "anthropic",
+      "readAt": "2026-12-14T05:22:57.943Z",
+      "lastSeenAt": "2026-12-14T05:22:57.943Z",
+      "steps": [
+        { "date": "2026-12-14", "markDiscountPct": 27.1 },
+        { "date": "2026-12-31", "markDiscountPct": 25.7 },
+        { "date": "2027-01-21", "markDiscountPct": 23.1 },
+        { "date": "2027-02-11", "markDiscountPct": 19.3 },
+        { "date": "2027-03-04", "markDiscountPct": 14.6 },
+        { "date": "2027-03-25", "markDiscountPct": 10.1 },
+        { "date": "2027-04-15", "markDiscountPct": 6.4 },
+        { "date": "2027-05-06", "markDiscountPct": 3.3 },
+        { "date": "2027-05-27", "markDiscountPct": 0 }
+      ]
+    },
+    {
+      "company": "spacex",
+      "readAt": "2026-12-14T05:23:13.999Z",
+      "lastSeenAt": "2026-12-14T05:23:13.999Z",
+      "steps": [
+        { "date": "2026-12-14", "markDiscountPct": 14.6 },
+        { "date": "2026-12-18", "markDiscountPct": 12.1 },
+        { "date": "2027-01-08", "markDiscountPct": 8.9 },
+        { "date": "2027-01-29", "markDiscountPct": 5.9 },
+        { "date": "2027-02-19", "markDiscountPct": 0 }
+      ]
+    }
+  ]
+}

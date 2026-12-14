@@ -1,0 +1,1002 @@
+{
+  "builtAt": "2026-12-14T05:31:08.770Z",
+  "base": {
+    "epoch": 1114,
+    "rows": [
+      {
+        "company": "anthropic",
+        "pair": {
+          "company": "anthropic",
+          "companyName": "Anthropic",
+          "ticker": "ANT",
+          "locked": { "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw", "symbol": "ANTHROPIC", "name": "Anthropic PreStocks", "decimals": 9, "program": "token-2022", "coingeckoId": "anthropic-prestocks-2" },
+          "publicShare": { "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe", "symbol": "ANT", "name": "Anthropic - Backpack Securities", "decimals": 6, "program": "token-2022", "coingeckoId": null },
+          "xstock": { "mint": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL", "symbol": "ANTx", "name": "Anthropic xStock", "decimals": 8, "program": "token-2022", "coingeckoId": "anthropic-xstock" },
+          "rwaId": "anthropic",
+          "rwaPreIpoId": "anthropic-pre-ipo",
+          "listingDate": "2026-11-19",
+          "conversionPool": { "address": "2HmUEB8WXgoC797RPh97the6tnJcpp7kHxpQjZRFTdkv", "dex": "Raydium CLMM" },
+          "issuerPage": "https://prestocks.com/anthropic",
+          "unlocks": [
+            {
+              "date": "2027-01-15",
+              "backingPct": 12,
+              "status": "expected",
+              "note": "Date the issuer expects to receive this part of the backing shares. It is an estimate and depends on when Anthropic reports full-year 2026 results.",
+              "source": { "label": "PreStocks Anthropic page, FAQ \"Why does the discount continue until 27 May 2027?\"", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+            },
+            {
+              "date": "2027-02-12",
+              "backingPct": 14,
+              "status": "expected",
+              "note": "Date the issuer expects to receive this part of the backing shares. It is an estimate and depends on when Anthropic reports full-year 2026 results.",
+              "source": { "label": "PreStocks Anthropic page, FAQ \"Why does the discount continue until 27 May 2027?\"", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+            },
+            {
+              "date": "2027-03-01",
+              "backingPct": 22,
+              "status": "expected",
+              "note": "Date the issuer expects to receive this part of the backing shares. It is an estimate and depends on when Anthropic reports full-year 2026 results.",
+              "source": { "label": "PreStocks Anthropic page, FAQ \"Why does the discount continue until 27 May 2027?\"", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+            },
+            {
+              "date": "2027-03-29",
+              "backingPct": 19,
+              "status": "expected",
+              "note": "Date the issuer expects to receive this part of the backing shares. It is an estimate and depends on when Anthropic reports full-year 2026 results.",
+              "source": { "label": "PreStocks Anthropic page, FAQ \"Why does the discount continue until 27 May 2027?\"", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+            },
+            {
+              "date": "2027-04-26",
+              "backingPct": 19,
+              "status": "expected",
+              "note": "Date the issuer expects to receive this part of the backing shares. It is an estimate and depends on when Anthropic reports full-year 2026 results.",
+              "source": { "label": "PreStocks Anthropic page, FAQ \"Why does the discount continue until 27 May 2027?\"", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+            },
+            {
+              "date": "2027-05-27",
+              "backingPct": 14,
+              "status": "expected",
+              "note": "Date the issuer expects to receive this part of the backing shares. It is an estimate and depends on when Anthropic reports full-year 2026 results.",
+              "source": { "label": "PreStocks Anthropic page, FAQ \"Why does the discount continue until 27 May 2027?\"", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+            }
+          ],
+          "lastLockupEndDate": "2027-05-17",
+          "finalUnlockDate": "2027-05-27",
+          "conversion": {
+            "parRatio": 1,
+            "feeStated": true,
+            "conversionCostPct": 5,
+            "netRatioAtFullUnlock": 0.95,
+            "wording": "Once the underlying shares are fully unlocked and received, conversion liquidity is provided at a 0% discount, which is 1:1 into the public stock token, before fees. Converting costs 5% on top of the discount, inclusive of the transfer fee and pool fee.",
+            "conversionDeadline": "2027-08-17",
+            "deadlineIsEstimate": true,
+            "notes": [
+              "The deadline is three months after the last unlock, which the issuer estimates at 17 May 2027; it says the deadline may be earlier.",
+              "After the deadline the tokens do not expire, but liquidity at 1:1 is no longer promised.",
+              "Converting means selling the token into the public share token in the conversion pool. No identity check."
+            ],
+            "sources": [
+              { "label": "PreStocks Anthropic page, FAQ on conversion, deadline and fees", "url": "https://prestocks.com/anthropic", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+            ]
+          }
+        },
+        "locked": {
+          "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+          "program": "token-2022",
+          "decimals": 9,
+          "supplyRaw": "5015364944964",
+          "supplyShareEq": 50153.64944964,
+          "multiplierNow": 10,
+          "multiplier": 1,
+          "newMultiplier": 10,
+          "newMultiplierEffectiveAt": 1793851320,
+          "transferFeeBpsNow": 100,
+          "olderFee": { "epoch": 1048, "bps": 500, "maximumFeeRaw": "18446744073709551615" },
+          "newerFee": { "epoch": 1050, "bps": 100, "maximumFeeRaw": "18446744073709551615" },
+          "epoch": 1114,
+          "pausable": true,
+          "paused": false,
+          "permanentDelegate": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+          "freezeAuthority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+          "mintAuthority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+          "transferFeeAuthority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+          "pauseAuthority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+          "multiplierAuthority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+          "transferHookProgram": null,
+          "confidentialTransfer": true,
+          "readAt": "2026-12-14T05:22:32.000Z",
+          "slot": 481291173,
+          "sources": [
+            {
+              "label": "Solana RPC getMultipleAccounts",
+              "url": "https://api.mainnet-beta.solana.com",
+              "fetchedAt": "2026-12-14T05:22:32.032Z",
+              "attribution": "solana-rpc",
+              "method": "POST",
+              "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\"],{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+            },
+            {
+              "label": "Solana RPC getEpochInfo",
+              "url": "https://api.mainnet-beta.solana.com",
+              "fetchedAt": "2026-12-14T05:22:30.076Z",
+              "attribution": "solana-rpc",
+              "method": "POST",
+              "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getEpochInfo\",\"params\":[]}"
+            }
+          ]
+        },
+        "publicShare": {
+          "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+          "program": "token-2022",
+          "decimals": 6,
+          "supplyRaw": "45501540962",
+          "supplyShareEq": 45501.540962,
+          "multiplierNow": 1,
+          "multiplier": 1,
+          "newMultiplier": 1,
+          "newMultiplierEffectiveAt": 0,
+          "transferFeeBpsNow": 0,
+          "olderFee": null,
+          "newerFee": null,
+          "epoch": 1114,
+          "pausable": true,
+          "paused": false,
+          "permanentDelegate": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+          "freezeAuthority": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+          "mintAuthority": "3Q4WiKM1tey24y1fbxeoAjxZhNgQkKEiYW6ZqbAwzzPw",
+          "transferFeeAuthority": null,
+          "pauseAuthority": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+          "multiplierAuthority": "3Q4WiKM1tey24y1fbxeoAjxZhNgQkKEiYW6ZqbAwzzPw",
+          "transferHookProgram": null,
+          "confidentialTransfer": true,
+          "readAt": "2026-12-14T05:22:32.000Z",
+          "slot": 481291173,
+          "sources": [
+            {
+              "label": "Solana RPC getMultipleAccounts",
+              "url": "https://api.mainnet-beta.solana.com",
+              "fetchedAt": "2026-12-14T05:22:32.032Z",
+              "attribution": "solana-rpc",
+              "method": "POST",
+              "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\"],{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+            },
+            {
+              "label": "Solana RPC getEpochInfo",
+              "url": "https://api.mainnet-beta.solana.com",
+              "fetchedAt": "2026-12-14T05:22:30.076Z",
+              "attribution": "solana-rpc",
+              "method": "POST",
+              "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getEpochInfo\",\"params\":[]}"
+            }
+          ]
+        },
+        "pool": {
+          "address": "2HmUEB8WXgoC797RPh97the6tnJcpp7kHxpQjZRFTdkv",
+          "dex": "Raydium CLMM",
+          "name": "ANT / ANTHRP",
+          "reserveUsd": 215884.7005,
+          "volume24hUsd": 30861.4559644174,
+          "trades24h": 278,
+          "traders24h": 120,
+          "createdAt": "2026-11-20T03:23:43Z",
+          "source": {
+            "label": "GeckoTerminal pools, 2 addresses",
+            "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/2HmUEB8WXgoC797RPh97the6tnJcpp7kHxpQjZRFTdkv,hPepu6zAuzJfFZshUWhsiPqG4LFe1FhHsd9gbQy45nE",
+            "fetchedAt": "2026-12-14T05:22:43.076Z",
+            "attribution": "geckoterminal"
+          }
+        },
+        "prices": {
+          "lockedUsdPerShare": 78.75,
+          "backpackUsdPerShare": null,
+          "xstockUsdPerShare": 117.09,
+          "underParPct": 32.744043043812454,
+          "against": "xstock",
+          "lastUpdated": "2026-12-14T05:21:49.000Z",
+          "source": {
+            "label": "CoinGecko /coins/markets, 10 ids",
+            "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=anthropic-prestocks-2,anthropic-xstock,spacex-prestocks-2,spacex-xstocks,spacex-backpack-securities,openai-prestocks-2,openai-republic-pre-ipo,openai-tessera-pre-ipo,openai-ondo-private-market-note,openai-gate-pre-ipo&per_page=250&page=1",
+            "fetchedAt": "2026-12-14T05:22:32.839Z",
+            "attribution": "coingecko"
+          }
+        },
+        "holderAccounts": 112223,
+        "company_totals": {
+          "rwaId": "anthropic",
+          "tokenizedCapUsd": 74915240.04304501,
+          "tokenizedVolume24hUsd": 19841467.80303803,
+          "perpOpenInterestUsd": 1369911594.2252104,
+          "perpVolume24hUsd": 903693892.8548181,
+          "source": {
+            "label": "CoinGecko /rwas/anthropic",
+            "url": "https://api.coingecko.com/api/v3/rwas/anthropic?tokens=true&tokenized_market_data=true&perps_market_data=true",
+            "fetchedAt": "2026-12-14T05:22:48.912Z",
+            "attribution": "coingecko"
+          }
+        },
+        "issuer": {
+          "company": "anthropic",
+          "steps": [
+            { "date": "2026-12-14", "markDiscountPct": 27.1 },
+            { "date": "2026-12-31", "markDiscountPct": 25.7 },
+            { "date": "2027-01-21", "markDiscountPct": 23.1 },
+            { "date": "2027-02-11", "markDiscountPct": 19.3 },
+            { "date": "2027-03-04", "markDiscountPct": 14.6 },
+            { "date": "2027-03-25", "markDiscountPct": 10.1 },
+            { "date": "2027-04-15", "markDiscountPct": 6.4 },
+            { "date": "2027-05-06", "markDiscountPct": 3.3 },
+            { "date": "2027-05-27", "markDiscountPct": 0 }
+          ],
+          "markDiscountNowPct": 27.1,
+          "poolRatio": 0.66610193487531,
+          "impliedDiscountPct": 29.062502856499577,
+          "sharePriceUsd": 117.17635642930496,
+          "tokenPriceUsd": 78.051397739199,
+          "conversionCostPct": 5,
+          "zeroDate": "2027-05-27",
+          "source": { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+        },
+        "sources": [
+          {
+            "label": "Solana RPC getMultipleAccounts",
+            "url": "https://api.mainnet-beta.solana.com",
+            "fetchedAt": "2026-12-14T05:22:32.032Z",
+            "attribution": "solana-rpc",
+            "method": "POST",
+            "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\"],{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+          },
+          {
+            "label": "Solana RPC getEpochInfo",
+            "url": "https://api.mainnet-beta.solana.com",
+            "fetchedAt": "2026-12-14T05:22:30.076Z",
+            "attribution": "solana-rpc",
+            "method": "POST",
+            "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getEpochInfo\",\"params\":[]}"
+          },
+          {
+            "label": "CoinGecko /coins/markets, 10 ids",
+            "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=anthropic-prestocks-2,anthropic-xstock,spacex-prestocks-2,spacex-xstocks,spacex-backpack-securities,openai-prestocks-2,openai-republic-pre-ipo,openai-tessera-pre-ipo,openai-ondo-private-market-note,openai-gate-pre-ipo&per_page=250&page=1",
+            "fetchedAt": "2026-12-14T05:22:32.839Z",
+            "attribution": "coingecko"
+          },
+          {
+            "label": "CoinGecko /rwas/anthropic",
+            "url": "https://api.coingecko.com/api/v3/rwas/anthropic?tokens=true&tokenized_market_data=true&perps_market_data=true",
+            "fetchedAt": "2026-12-14T05:22:48.912Z",
+            "attribution": "coingecko"
+          },
+          {
+            "label": "GeckoTerminal pools, 2 addresses",
+            "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/2HmUEB8WXgoC797RPh97the6tnJcpp7kHxpQjZRFTdkv,hPepu6zAuzJfFZshUWhsiPqG4LFe1FhHsd9gbQy45nE",
+            "fetchedAt": "2026-12-14T05:22:43.076Z",
+            "attribution": "geckoterminal"
+          },
+          {
+            "label": "GeckoTerminal token info, Pren...Lkhw",
+            "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw/info",
+            "fetchedAt": "2026-12-14T05:22:57.093Z",
+            "attribution": "geckoterminal"
+          },
+          { "label": "PreStocks discount plan, Anthropic", "url": "https://prestocks.com/api/postipo/anthropic", "fetchedAt": "2026-12-14T05:22:57.943Z", "attribution": "issuer" }
+        ]
+      },
+      {
+        "company": "spacex",
+        "pair": {
+          "company": "spacex",
+          "companyName": "SpaceX",
+          "ticker": "SPCX",
+          "locked": { "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh", "symbol": "SPACEX", "name": "SpaceX PreStocks", "decimals": 9, "program": "token-2022", "coingeckoId": "spacex-prestocks-2" },
+          "publicShare": { "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb", "symbol": "SPCX", "name": "SpaceX - Backpack Securities", "decimals": 6, "program": "token-2022", "coingeckoId": "spacex-backpack-securities" },
+          "xstock": { "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8", "symbol": "SPCXx", "name": "SpaceX xStock", "decimals": 8, "program": "token-2022", "coingeckoId": "spacex-xstocks" },
+          "rwaId": "spacex",
+          "rwaPreIpoId": "spacex-pre-ipo",
+          "listingDate": "2026-06-12",
+          "conversionPool": { "address": "hPepu6zAuzJfFZshUWhsiPqG4LFe1FhHsd9gbQy45nE", "dex": "Raydium CLMM" },
+          "issuerPage": "https://prestocks.com/spacex",
+          "unlocks": [
+            {
+              "date": "2026-12-12",
+              "backingPct": 67,
+              "status": "reported",
+              "note": "About 67% of the backing is SpaceX shares, unlocking on 12 December 2026. Unlocked shares still have to be distributed and received before they add conversion liquidity.",
+              "source": { "label": "PreStocks SpaceX page, FAQ \"Why does the discount continue until February 2027?\"", "url": "https://prestocks.com/spacex", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+            },
+            {
+              "date": "2027-02-02",
+              "backingPct": 33,
+              "status": "expected",
+              "note": "About 33% was xAI shares, which became SpaceX shares under a company lock-up until 2 February 2027.",
+              "source": { "label": "PreStocks SpaceX page, FAQ \"Why does the discount continue until February 2027?\"", "url": "https://prestocks.com/spacex", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+            }
+          ],
+          "lastLockupEndDate": "2027-02-02",
+          "finalUnlockDate": "2027-02-19",
+          "conversion": {
+            "parRatio": 1,
+            "feeStated": true,
+            "conversionCostPct": 5,
+            "netRatioAtFullUnlock": 0.95,
+            "wording": "Once the underlying shares are fully unlocked and received, conversion liquidity is provided at a 0% discount, which is 1:1 into the public stock token, before fees. Converting costs 5% on top of the discount, inclusive of the transfer fee and pool fee.",
+            "conversionDeadline": "2027-05-02",
+            "deadlineIsEstimate": false,
+            "notes": [
+              "The deadline is three months after the last unlock on 2 February 2027.",
+              "After the deadline the tokens do not expire, but liquidity at 1:1 is no longer promised.",
+              "Converting means selling the token into the public share token in the conversion pool. No identity check."
+            ],
+            "sources": [
+              { "label": "PreStocks SpaceX page, FAQ on conversion, deadline and fees", "url": "https://prestocks.com/spacex", "fetchedAt": "2026-12-14T04:38:07.000Z", "attribution": "issuer" }
+            ]
+          }
+        },
+        "locked": {
+          "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+          "program": "token-2022",
+          "decimals": 9,
+          "supplyRaw": "7326412929358",
+          "supplyShareEq": 36632.06464679,
+          "multiplierNow": 5,
+          "multiplier": 1,
+          "newMultiplier": 5,
+          "newMultiplierEffectiveAt": 1781065800,
+          "transferFeeBpsNow": 100,
+          "olderFee": { "epoch": 1032, "bps": 50, "maximumFeeRaw": "18446744073709551615" },
+          "newerFee": { "epoch": 1039, "bps": 100, "maximumFeeRaw": "18446744073709551615" },
+          "epoch": 1114,
+          "pausable": true,
+          "paused": false,
+          "permanentDelegate": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+          "freezeAuthority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+          "mintAuthority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+          "transferFeeAuthority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+          "pauseAuthority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+          "multiplierAuthority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+          "transferHookProgram": null,
+          "confidentialTransfer": true,
+          "readAt": "2026-12-14T05:22:32.000Z",
+          "slot": 481291173,
+          "sources": [
+            {
+              "label": "Solana RPC getMultipleAccounts",
+              "url": "https://api.mainnet-beta.solana.com",
+              "fetchedAt": "2026-12-14T05:22:32.032Z",
+              "attribution": "solana-rpc",
+              "method": "POST",
+              "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\"],{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+            },
+            {
+              "label": "Solana RPC getEpochInfo",
+              "url": "https://api.mainnet-beta.solana.com",
+              "fetchedAt": "2026-12-14T05:22:30.076Z",
+              "attribution": "solana-rpc",
+              "method": "POST",
+              "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getEpochInfo\",\"params\":[]}"
+            }
+          ]
+        },
+        "publicShare": {
+          "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+          "program": "token-2022",
+          "decimals": 6,
+          "supplyRaw": "105934290250",
+          "supplyShareEq": 105934.29025,
+          "multiplierNow": 1,
+          "multiplier": 1,
+          "newMultiplier": 1,
+          "newMultiplierEffectiveAt": 0,
+          "transferFeeBpsNow": 0,
+          "olderFee": null,
+          "newerFee": null,
+          "epoch": 1114,
+          "pausable": true,
+          "paused": false,
+          "permanentDelegate": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+          "freezeAuthority": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+          "mintAuthority": "HK6jF79duLLLfCMRQFBSgo6CgQ5mF4tFMFU7CmKcXctZ",
+          "transferFeeAuthority": null,
+          "pauseAuthority": "2cVYpagTt7ZGc3mmTXBa7fAznUtx5DUu6aCq8uVDaf4a",
+          "multiplierAuthority": "HK6jF79duLLLfCMRQFBSgo6CgQ5mF4tFMFU7CmKcXctZ",
+          "transferHookProgram": null,
+          "confidentialTransfer": true,
+          "readAt": "2026-12-14T05:22:32.000Z",
+          "slot": 481291173,
+          "sources": [
+            {
+              "label": "Solana RPC getMultipleAccounts",
+              "url": "https://api.mainnet-beta.solana.com",
+              "fetchedAt": "2026-12-14T05:22:32.032Z",
+              "attribution": "solana-rpc",
+              "method": "POST",
+              "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\"],{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+            },
+            {
+              "label": "Solana RPC getEpochInfo",
+              "url": "https://api.mainnet-beta.solana.com",
+              "fetchedAt": "2026-12-14T05:22:30.076Z",
+              "attribution": "solana-rpc",
+              "method": "POST",
+              "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getEpochInfo\",\"params\":[]}"
+            }
+          ]
+        },
+        "pool": {
+          "address": "hPepu6zAuzJfFZshUWhsiPqG4LFe1FhHsd9gbQy45nE",
+          "dex": "Raydium CLMM",
+          "name": "SPACEX / SPCX",
+          "reserveUsd": 192568.1105,
+          "volume24hUsd": 3633.2750160576,
+          "trades24h": 12,
+          "traders24h": 9,
+          "createdAt": "2026-11-05T17:27:39Z",
+          "source": {
+            "label": "GeckoTerminal pools, 2 addresses",
+            "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/2HmUEB8WXgoC797RPh97the6tnJcpp7kHxpQjZRFTdkv,hPepu6zAuzJfFZshUWhsiPqG4LFe1FhHsd9gbQy45nE",
+            "fetchedAt": "2026-12-14T05:22:43.076Z",
+            "attribution": "geckoterminal"
+          }
+        },
+        "prices": {
+          "lockedUsdPerShare": 119.52,
+          "backpackUsdPerShare": 144.13,
+          "xstockUsdPerShare": 144.13,
+          "underParPct": 17.07486297092903,
+          "against": "xstock",
+          "lastUpdated": "2026-12-14T05:21:49.000Z",
+          "source": {
+            "label": "CoinGecko /coins/markets, 10 ids",
+            "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=anthropic-prestocks-2,anthropic-xstock,spacex-prestocks-2,spacex-xstocks,spacex-backpack-securities,openai-prestocks-2,openai-republic-pre-ipo,openai-tessera-pre-ipo,openai-ondo-private-market-note,openai-gate-pre-ipo&per_page=250&page=1",
+            "fetchedAt": "2026-12-14T05:22:32.839Z",
+            "attribution": "coingecko"
+          }
+        },
+        "holderAccounts": 9296,
+        "company_totals": {
+          "rwaId": "spacex",
+          "tokenizedCapUsd": 293113401.45369273,
+          "tokenizedVolume24hUsd": 22973491.848376002,
+          "perpOpenInterestUsd": 595080600.5740701,
+          "perpVolume24hUsd": 610052231.6122066,
+          "source": {
+            "label": "CoinGecko /rwas/spacex",
+            "url": "https://api.coingecko.com/api/v3/rwas/spacex?tokens=true&tokenized_market_data=true&perps_market_data=true",
+            "fetchedAt": "2026-12-14T05:23:04.980Z",
+            "attribution": "coingecko"
+          }
+        },
+        "issuer": {
+          "company": "spacex",
+          "steps": [
+            { "date": "2026-12-14", "markDiscountPct": 14.6 },
+            { "date": "2026-12-18", "markDiscountPct": 12.1 },
+            { "date": "2027-01-08", "markDiscountPct": 8.9 },
+            { "date": "2027-01-29", "markDiscountPct": 5.9 },
+            { "date": "2027-02-19", "markDiscountPct": 0 }
+          ],
+          "markDiscountNowPct": 14.6,
+          "poolRatio": 0.8389409493674018,
+          "impliedDiscountPct": 11.953151528025955,
+          "sharePriceUsd": 144.16488713542253,
+          "tokenPriceUsd": 120.94582727883571,
+          "conversionCostPct": 5,
+          "zeroDate": "2027-02-19",
+          "source": { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+        },
+        "sources": [
+          {
+            "label": "Solana RPC getMultipleAccounts",
+            "url": "https://api.mainnet-beta.solana.com",
+            "fetchedAt": "2026-12-14T05:22:32.032Z",
+            "attribution": "solana-rpc",
+            "method": "POST",
+            "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\",\"ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe\",\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\",\"SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb\"],{\"encoding\":\"jsonParsed\",\"commitment\":\"confirmed\"}]}"
+          },
+          {
+            "label": "Solana RPC getEpochInfo",
+            "url": "https://api.mainnet-beta.solana.com",
+            "fetchedAt": "2026-12-14T05:22:30.076Z",
+            "attribution": "solana-rpc",
+            "method": "POST",
+            "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getEpochInfo\",\"params\":[]}"
+          },
+          {
+            "label": "CoinGecko /coins/markets, 10 ids",
+            "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=anthropic-prestocks-2,anthropic-xstock,spacex-prestocks-2,spacex-xstocks,spacex-backpack-securities,openai-prestocks-2,openai-republic-pre-ipo,openai-tessera-pre-ipo,openai-ondo-private-market-note,openai-gate-pre-ipo&per_page=250&page=1",
+            "fetchedAt": "2026-12-14T05:22:32.839Z",
+            "attribution": "coingecko"
+          },
+          {
+            "label": "CoinGecko /rwas/spacex",
+            "url": "https://api.coingecko.com/api/v3/rwas/spacex?tokens=true&tokenized_market_data=true&perps_market_data=true",
+            "fetchedAt": "2026-12-14T05:23:04.980Z",
+            "attribution": "coingecko"
+          },
+          {
+            "label": "GeckoTerminal pools, 2 addresses",
+            "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/2HmUEB8WXgoC797RPh97the6tnJcpp7kHxpQjZRFTdkv,hPepu6zAuzJfFZshUWhsiPqG4LFe1FhHsd9gbQy45nE",
+            "fetchedAt": "2026-12-14T05:22:43.076Z",
+            "attribution": "geckoterminal"
+          },
+          {
+            "label": "GeckoTerminal token info, PreA...sfTh",
+            "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh/info",
+            "fetchedAt": "2026-12-14T05:23:11.085Z",
+            "attribution": "geckoterminal"
+          },
+          { "label": "PreStocks discount plan, SpaceX", "url": "https://prestocks.com/api/postipo/spacex", "fetchedAt": "2026-12-14T05:23:13.999Z", "attribution": "issuer" }
+        ]
+      }
+    ],
+    "market": {
+      "prices": [
+        { "id": "spacex-xstocks", "name": "SpaceX xStock", "priceUsd": 144.13, "volume24hUsd": 1851215, "marketCapUsd": 84998460 },
+        { "id": "anthropic-xstock", "name": "Anthropic xStock", "priceUsd": 117.09, "volume24hUsd": 1176391, "marketCapUsd": 25443364 },
+        { "id": "openai-republic-pre-ipo", "name": "OpenAI (Republic Pre-IPO)", "priceUsd": 810.06, "volume24hUsd": 892796, "marketCapUsd": 23558100 },
+        { "id": "openai-ondo-private-market-note", "name": "OpenAI (Ondo Private Market Note)", "priceUsd": 971.64, "volume24hUsd": 3109.24, "marketCapUsd": 16425598 },
+        { "id": "spacex-backpack-securities", "name": "SpaceX (Backpack Securities)", "priceUsd": 144.13, "volume24hUsd": 3171050, "marketCapUsd": 15282961 },
+        { "id": "anthropic-prestocks-2", "name": "Anthropic PreStocks", "priceUsd": 78.75, "volume24hUsd": 49143, "marketCapUsd": 3913084 },
+        { "id": "openai-prestocks-2", "name": "OpenAI PreStocks", "priceUsd": 1103.53, "volume24hUsd": 794134, "marketCapUsd": 1527460 },
+        { "id": "spacex-prestocks-2", "name": "SpaceX PreStocks", "priceUsd": 119.52, "volume24hUsd": 3625.05, "marketCapUsd": 875516 },
+        { "id": "openai-tessera-pre-ipo", "name": "OpenAI (Tessera Pre-IPO)", "priceUsd": 1013.36, "volume24hUsd": 35531, "marketCapUsd": 693336 },
+        { "id": "openai-gate-pre-ipo", "name": "OpenAI (Gate Pre-IPO)", "priceUsd": 806.43, "volume24hUsd": 24948, "marketCapUsd": 0 }
+      ],
+      "source": {
+        "label": "CoinGecko /coins/markets, 10 ids",
+        "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=anthropic-prestocks-2,anthropic-xstock,spacex-prestocks-2,spacex-xstocks,spacex-backpack-securities,openai-prestocks-2,openai-republic-pre-ipo,openai-tessera-pre-ipo,openai-ondo-private-market-note,openai-gate-pre-ipo&per_page=250&page=1",
+        "fetchedAt": "2026-12-14T05:22:32.839Z",
+        "attribution": "coingecko"
+      }
+    }
+  },
+  "ladders": {
+    "rows": [
+      {
+        "company": "anthropic",
+        "ladder": [
+          {
+            "size": "oneShareEq",
+            "direction": "sell",
+            "inMint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+            "outMint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+            "inRaw": "100000000",
+            "outRaw": "669975",
+            "lockedShareEq": 1,
+            "publicShares": 0.669975,
+            "ratioOfPar": 0.669975,
+            "underParPct": 33.0025,
+            "priceImpactPct": 1.5139977458445455,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 79.7797341815868,
+            "routeLabels": ["Meteora DLMM", "Meteora DLMM"],
+            "singlePool": false,
+            "slot": 481291368,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=100000000&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:14.713Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "oneShareEq",
+            "direction": "buy",
+            "inMint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+            "outMint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+            "inRaw": "1000000",
+            "outRaw": "148611009",
+            "lockedShareEq": 1.48611009,
+            "publicShares": 1,
+            "ratioOfPar": 0.6728976586115502,
+            "underParPct": 32.71023413884498,
+            "priceImpactPct": 0,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 117.2758249254626,
+            "routeLabels": ["Raydium CLMM"],
+            "singlePool": true,
+            "slot": 481291371,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&outputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&amount=1000000&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:15.712Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "usd100",
+            "direction": "sell",
+            "inMint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+            "outMint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+            "inRaw": "125345115",
+            "outRaw": "839170",
+            "lockedShareEq": 1.25345115,
+            "publicShares": 0.83917,
+            "ratioOfPar": 0.6694875983001012,
+            "underParPct": 33.05124016998988,
+            "priceImpactPct": 1.5856455609345177,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 99.99999955660428,
+            "routeLabels": ["Meteora DLMM", "GoonFi V2"],
+            "singlePool": false,
+            "slot": 481291378,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=125345115&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:17.214Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "usd100",
+            "direction": "buy",
+            "inMint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+            "outMint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+            "inRaw": "852690",
+            "outRaw": "126719013",
+            "lockedShareEq": 1.26719013,
+            "publicShares": 0.85269,
+            "ratioOfPar": 0.6728982335113358,
+            "underParPct": 32.710176648866415,
+            "priceImpactPct": 0,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 99.98232390174749,
+            "routeLabels": ["Raydium CLMM"],
+            "singlePool": true,
+            "slot": 481291385,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&outputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&amount=852690&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:18.726Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "usd1000",
+            "direction": "sell",
+            "inMint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+            "outMint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+            "inRaw": "1253451155",
+            "outRaw": "8345982",
+            "lockedShareEq": 12.534511550000001,
+            "publicShares": 8.345982,
+            "ratioOfPar": 0.6658402257405873,
+            "underParPct": 33.415977425941264,
+            "priceImpactPct": 0,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 978.632845549782,
+            "routeLabels": ["Meteora DLMM", "BisonFi", "GoonFi V2"],
+            "singlePool": false,
+            "slot": 481291393,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=1253451155&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:20.209Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "usd1000",
+            "direction": "buy",
+            "inMint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+            "outMint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+            "inRaw": "8526906",
+            "outRaw": "1267191590",
+            "lockedShareEq": 12.671915899999998,
+            "publicShares": 8.526906,
+            "ratioOfPar": 0.6728979317168607,
+            "underParPct": 32.71020682831393,
+            "priceImpactPct": 0,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 999.8360752193325,
+            "routeLabels": ["Raydium CLMM"],
+            "singlePool": true,
+            "slot": 481291400,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&outputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&amount=8526906&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:21.719Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "usd10000",
+            "direction": "sell",
+            "inMint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+            "outMint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+            "inRaw": "12534511555",
+            "outRaw": "82756746",
+            "lockedShareEq": 125.34511555,
+            "publicShares": 82.756746,
+            "ratioOfPar": 0.6602311197917278,
+            "underParPct": 33.976888020827225,
+            "priceImpactPct": 3.5922210832369914,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 10065.923236050874,
+            "routeLabels": ["Raydium CLMM", "Meteora DLMM", "BisonFi", "GoonFi V2"],
+            "singlePool": false,
+            "slot": 481291407,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=12534511555&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:23.248Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "usd10000",
+            "direction": "buy",
+            "inMint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+            "outMint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+            "inRaw": "85269065",
+            "outRaw": "12671868381",
+            "lockedShareEq": 126.71868380999999,
+            "publicShares": 85.269065,
+            "ratioOfPar": 0.6729004945146929,
+            "underParPct": 32.709950548530706,
+            "priceImpactPct": 0,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 10000.035134268717,
+            "routeLabels": ["Raydium CLMM"],
+            "singlePool": true,
+            "slot": 481291414,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&outputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&amount=85269065&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:24.740Z",
+              "attribution": "jupiter"
+            }
+          }
+        ],
+        "poolFeeBps": 1,
+        "spotRatioOfPar": 0.6661020258608892,
+        "sources": [
+          {
+            "label": "Solana RPC getMultipleAccounts, pool state",
+            "url": "https://api.mainnet-beta.solana.com",
+            "fetchedAt": "2026-12-14T05:23:14.767Z",
+            "attribution": "solana-rpc",
+            "method": "POST",
+            "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"2HmUEB8WXgoC797RPh97the6tnJcpp7kHxpQjZRFTdkv\",\"hPepu6zAuzJfFZshUWhsiPqG4LFe1FhHsd9gbQy45nE\"],{\"encoding\":\"base64\",\"commitment\":\"confirmed\"}]}"
+          },
+          {
+            "label": "Jupiter quote",
+            "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw&outputMint=ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe&amount=100000000&slippageBps=50",
+            "fetchedAt": "2026-12-14T05:23:14.713Z",
+            "attribution": "jupiter"
+          }
+        ]
+      },
+      {
+        "company": "spacex",
+        "ladder": [
+          {
+            "size": "oneShareEq",
+            "direction": "sell",
+            "inMint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+            "outMint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+            "inRaw": "200000000",
+            "outRaw": "830369",
+            "lockedShareEq": 1,
+            "publicShares": 0.830369,
+            "ratioOfPar": 0.830369,
+            "underParPct": 16.963099999999997,
+            "priceImpactPct": 0,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 118.3237258642458,
+            "routeLabels": ["Raydium CLMM"],
+            "singlePool": true,
+            "slot": 481291421,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=200000000&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:26.207Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "oneShareEq",
+            "direction": "buy",
+            "inMint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+            "outMint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+            "inRaw": "1000000",
+            "outRaw": "235996874",
+            "lockedShareEq": 1.17998437,
+            "publicShares": 1,
+            "ratioOfPar": 0.84746885248997,
+            "underParPct": 15.253114751003006,
+            "priceImpactPct": 3.187106775404245,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 144.2164803360134,
+            "routeLabels": ["Byreal", "Meteora DLMM"],
+            "singlePool": false,
+            "slot": 481291428,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&outputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&amount=1000000&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:27.729Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "usd100",
+            "direction": "sell",
+            "inMint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+            "outMint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+            "inRaw": "169027807",
+            "outRaw": "701790",
+            "lockedShareEq": 0.845139035,
+            "publicShares": 0.70179,
+            "ratioOfPar": 0.8303840799401723,
+            "underParPct": 16.961592005982773,
+            "priceImpactPct": 0,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 99.99999949451323,
+            "routeLabels": ["Raydium CLMM"],
+            "singlePool": true,
+            "slot": 481291436,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=169027807&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:29.221Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "usd100",
+            "direction": "buy",
+            "inMint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+            "outMint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+            "inRaw": "693402",
+            "outRaw": "163640766",
+            "lockedShareEq": 0.81820383,
+            "publicShares": 0.693402,
+            "ratioOfPar": 0.8474685336048843,
+            "underParPct": 15.253146639511572,
+            "priceImpactPct": 3.187070346691534,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 99.99999589795236,
+            "routeLabels": ["Byreal", "Meteora DLMM"],
+            "singlePool": false,
+            "slot": 481291443,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&outputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&amount=693402&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:30.725Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "usd1000",
+            "direction": "sell",
+            "inMint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+            "outMint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+            "inRaw": "1690278078",
+            "outRaw": "7010972",
+            "lockedShareEq": 8.45139039,
+            "publicShares": 7.010972,
+            "ratioOfPar": 0.8295643292369552,
+            "underParPct": 17.043567076304477,
+            "priceImpactPct": 0,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 999.9999996780814,
+            "routeLabels": ["Raydium CLMM"],
+            "singlePool": true,
+            "slot": 481291450,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=1690278078&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:32.235Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "usd1000",
+            "direction": "buy",
+            "inMint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+            "outMint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+            "inRaw": "6934020",
+            "outRaw": "1634562791",
+            "lockedShareEq": 8.172813955,
+            "publicShares": 6.93402,
+            "ratioOfPar": 0.848425039182236,
+            "underParPct": 15.1574960817764,
+            "priceImpactPct": 3.2962162380744733,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 999.9999589795236,
+            "routeLabels": ["Raydium CLMM"],
+            "singlePool": true,
+            "slot": 481291456,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&outputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&amount=6934020&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:33.728Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "usd10000",
+            "direction": "sell",
+            "inMint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+            "outMint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+            "inRaw": "16902780785",
+            "outRaw": "69380097",
+            "lockedShareEq": 84.51390392500001,
+            "publicShares": 69.380097,
+            "ratioOfPar": 0.8209311578077122,
+            "underParPct": 17.90688421922878,
+            "priceImpactPct": 0.03194093162249986,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 9999.999999738908,
+            "routeLabels": ["Raydium CLMM", "Meteora DLMM", "Raydium CLMM"],
+            "singlePool": false,
+            "slot": 481291463,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=16902780785&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:35.244Z",
+              "attribution": "jupiter"
+            }
+          },
+          {
+            "size": "usd10000",
+            "direction": "buy",
+            "inMint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+            "outMint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+            "inRaw": "69340202",
+            "outRaw": "16213749574",
+            "lockedShareEq": 81.06874787000001,
+            "publicShares": 69.340202,
+            "ratioOfPar": 0.8553259279542884,
+            "underParPct": 14.46740720457116,
+            "priceImpactPct": 3.9905809225700306,
+            "costVsSpotPct": null,
+            "impactPct": null,
+            "usdValue": 9991.057535085665,
+            "routeLabels": ["Byreal", "Meteora DLMM", "Raydium CLMM"],
+            "singlePool": false,
+            "slot": 481291470,
+            "source": {
+              "label": "Jupiter quote",
+              "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&outputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&amount=69340202&slippageBps=50",
+              "fetchedAt": "2026-12-14T05:23:36.735Z",
+              "attribution": "jupiter"
+            }
+          }
+        ],
+        "poolFeeBps": 1,
+        "spotRatioOfPar": 0.8389409493674017,
+        "sources": [
+          {
+            "label": "Solana RPC getMultipleAccounts, pool state",
+            "url": "https://api.mainnet-beta.solana.com",
+            "fetchedAt": "2026-12-14T05:23:14.767Z",
+            "attribution": "solana-rpc",
+            "method": "POST",
+            "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getMultipleAccounts\",\"params\":[[\"2HmUEB8WXgoC797RPh97the6tnJcpp7kHxpQjZRFTdkv\",\"hPepu6zAuzJfFZshUWhsiPqG4LFe1FhHsd9gbQy45nE\"],{\"encoding\":\"base64\",\"commitment\":\"confirmed\"}]}"
+          },
+          {
+            "label": "Jupiter quote",
+            "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh&outputMint=SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb&amount=200000000&slippageBps=50",
+            "fetchedAt": "2026-12-14T05:23:26.207Z",
+            "attribution": "jupiter"
+          }
+        ]
+      }
+    ]
+  }
+}

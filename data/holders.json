@@ -1,0 +1,70 @@
+{
+  "builtAt": "2026-12-14T05:31:08.770Z",
+  "note": "Counted from every Token-2022 account of each mint. Most accounts hold dust: compare accountsWithBalance with ownersByUsd.",
+  "stats": {
+    "anthropic": {
+      "company": "anthropic",
+      "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+      "tokenAccounts": 188823,
+      "accountsWithBalance": 117135,
+      "owners": 180937,
+      "ownersWithBalance": 112227,
+      "ownersByUsd": [
+        { "minUsd": 1, "owners": 17922 },
+        { "minUsd": 10, "owners": 4788 },
+        { "minUsd": 100, "owners": 1145 },
+        { "minUsd": 1000, "owners": 231 },
+        { "minUsd": 10000, "owners": 45 }
+      ],
+      "ownersByShareEq": [
+        { "minShareEq": 0.1, "owners": 5700 },
+        { "minShareEq": 1, "owners": 1368 },
+        { "minShareEq": 10, "owners": 302 },
+        { "minShareEq": 100, "owners": 56 },
+        { "minShareEq": 1000, "owners": 8 }
+      ],
+      "top10Pct": 55.52,
+      "perShareUsd": 78.75,
+      "source": {
+        "label": "Solana RPC getProgramAccounts, every token account of the mint",
+        "url": "https://api.mainnet-beta.solana.com",
+        "fetchedAt": "2026-12-14T05:25:49.640Z",
+        "attribution": "solana-rpc",
+        "method": "POST",
+        "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getProgramAccounts\",\"params\":[\"TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb\",{\"encoding\":\"base64\",\"dataSlice\":{\"offset\":32,\"length\":40},\"filters\":[{\"memcmp\":{\"offset\":0,\"bytes\":\"Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw\"}}]}]}"
+      }
+    },
+    "spacex": {
+      "company": "spacex",
+      "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+      "tokenAccounts": 17079,
+      "accountsWithBalance": 9301,
+      "owners": 17070,
+      "ownersWithBalance": 9296,
+      "ownersByUsd": [
+        { "minUsd": 1, "owners": 3234 },
+        { "minUsd": 10, "owners": 1795 },
+        { "minUsd": 100, "owners": 695 },
+        { "minUsd": 1000, "owners": 205 },
+        { "minUsd": 10000, "owners": 55 }
+      ],
+      "ownersByShareEq": [
+        { "minShareEq": 0.1, "owners": 1689 },
+        { "minShareEq": 1, "owners": 656 },
+        { "minShareEq": 10, "owners": 181 },
+        { "minShareEq": 100, "owners": 50 },
+        { "minShareEq": 1000, "owners": 6 }
+      ],
+      "top10Pct": 52.54,
+      "perShareUsd": 119.52,
+      "source": {
+        "label": "Solana RPC getProgramAccounts, every token account of the mint",
+        "url": "https://api.mainnet-beta.solana.com",
+        "fetchedAt": "2026-12-14T05:26:19.954Z",
+        "attribution": "solana-rpc",
+        "method": "POST",
+        "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getProgramAccounts\",\"params\":[\"TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb\",{\"encoding\":\"base64\",\"dataSlice\":{\"offset\":32,\"length\":40},\"filters\":[{\"memcmp\":{\"offset\":0,\"bytes\":\"PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh\"}}]}]}"
+      }
+    }
+  }
+}
