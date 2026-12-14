@@ -1,0 +1,8 @@
+{
+  "cluster": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "deployed": false,
+  "programId": null,
+  "lockedMint": null,
+  "publicMint": null
+}

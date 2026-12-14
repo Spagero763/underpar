@@ -1,0 +1,623 @@
+{
+  "address": "BjsP6MNoKKJRx21pdukSMpExKLm1923vGLwnDeeMvYhj",
+  "metadata": {
+    "name": "underpar",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Resting orders priced as a fraction of par"
+  },
+  "instructions": [
+    {
+      "name": "cancel",
+      "docs": [
+        "Returns what is left in the vault to the maker and closes the order."
+      ],
+      "discriminator": [
+        232,
+        219,
+        223,
+        41,
+        219,
+        236,
+        220,
+        190
+      ],
+      "accounts": [
+        {
+          "name": "maker",
+          "writable": true,
+          "signer": true,
+          "relations": [
+            "order"
+          ]
+        },
+        {
+          "name": "order",
+          "writable": true
+        },
+        {
+          "name": "vault",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "order"
+              }
+            ]
+          }
+        },
+        {
+          "name": "give_mint",
+          "writable": true,
+          "relations": [
+            "order"
+          ]
+        },
+        {
+          "name": "maker_give_account",
+          "writable": true
+        },
+        {
+          "name": "give_token_program"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "fill",
+      "docs": [
+        "Takes `give_amount` out of the vault and pays the maker its par value at the order's price."
+      ],
+      "discriminator": [
+        168,
+        96,
+        183,
+        163,
+        92,
+        10,
+        40,
+        160
+      ],
+      "accounts": [
+        {
+          "name": "taker",
+          "signer": true
+        },
+        {
+          "name": "maker",
+          "writable": true,
+          "relations": [
+            "order"
+          ]
+        },
+        {
+          "name": "order",
+          "writable": true
+        },
+        {
+          "name": "vault",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "order"
+              }
+            ]
+          }
+        },
+        {
+          "name": "give_mint",
+          "writable": true,
+          "relations": [
+            "order"
+          ]
+        },
+        {
+          "name": "get_mint",
+          "relations": [
+            "order"
+          ]
+        },
+        {
+          "name": "taker_give_account",
+          "writable": true
+        },
+        {
+          "name": "taker_get_account",
+          "writable": true
+        },
+        {
+          "name": "maker_get_account",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "account",
+                "path": "maker"
+              },
+              {
+                "kind": "account",
+                "path": "get_token_program"
+              },
+              {
+                "kind": "account",
+                "path": "get_mint"
+              }
+            ],
+            "program": {
+              "kind": "const",
+              "value": [
+                140,
+                151,
+                37,
+                143,
+                78,
+                36,
+                137,
+                241,
+                187,
+                61,
+                16,
+                41,
+                20,
+                142,
+                13,
+                131,
+                11,
+                90,
+                19,
+                153,
+                218,
+                255,
+                16,
+                132,
+                4,
+                142,
+                123,
+                216,
+                219,
+                233,
+                248,
+                89
+              ]
+            }
+          }
+        },
+        {
+          "name": "give_token_program"
+        },
+        {
+          "name": "get_token_program"
+        }
+      ],
+      "args": [
+        {
+          "name": "give_amount",
+          "type": "u64"
+        },
+        {
+          "name": "max_pay",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "place",
+      "docs": [
+        "Escrows `give_amount` of the give mint and rests an order at `par_bps`:",
+        "scaled UI units of the get mint asked per scaled UI unit given, times 10,000."
+      ],
+      "discriminator": [
+        143,
+        53,
+        56,
+        40,
+        41,
+        16,
+        5,
+        75
+      ],
+      "accounts": [
+        {
+          "name": "maker",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "order",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  111,
+                  114,
+                  100,
+                  101,
+                  114
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "maker"
+              },
+              {
+                "kind": "arg",
+                "path": "id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "vault",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "order"
+              }
+            ]
+          }
+        },
+        {
+          "name": "give_mint"
+        },
+        {
+          "name": "get_mint"
+        },
+        {
+          "name": "maker_give_account",
+          "writable": true
+        },
+        {
+          "name": "give_token_program"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "id",
+          "type": "u64"
+        },
+        {
+          "name": "give_amount",
+          "type": "u64"
+        },
+        {
+          "name": "par_bps",
+          "type": "u32"
+        },
+        {
+          "name": "expires_at",
+          "type": "i64"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Order",
+      "discriminator": [
+        134,
+        173,
+        223,
+        185,
+        77,
+        86,
+        28,
+        51
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Cancelled",
+      "discriminator": [
+        136,
+        23,
+        42,
+        65,
+        143,
+        233,
+        234,
+        46
+      ]
+    },
+    {
+      "name": "Filled",
+      "discriminator": [
+        134,
+        4,
+        17,
+        63,
+        221,
+        45,
+        177,
+        173
+      ]
+    },
+    {
+      "name": "Placed",
+      "discriminator": [
+        182,
+        12,
+        15,
+        19,
+        155,
+        29,
+        175,
+        156
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "ZeroAmount",
+      "msg": "Amount is zero"
+    },
+    {
+      "code": 6001,
+      "name": "ZeroPrice",
+      "msg": "Price is zero"
+    },
+    {
+      "code": 6002,
+      "name": "SameMint",
+      "msg": "Give mint and get mint are the same"
+    },
+    {
+      "code": 6003,
+      "name": "ExpiryInPast",
+      "msg": "Expiry is not in the future"
+    },
+    {
+      "code": 6004,
+      "name": "OrderExpired",
+      "msg": "Order has expired"
+    },
+    {
+      "code": 6005,
+      "name": "TransferHookSet",
+      "msg": "Mint has a transfer hook program"
+    },
+    {
+      "code": 6006,
+      "name": "InterestBearingMint",
+      "msg": "Mint is interest bearing, so its UI amount is not an exact ratio"
+    },
+    {
+      "code": 6007,
+      "name": "BadMultiplier",
+      "msg": "Mint multiplier is not a positive normal number"
+    },
+    {
+      "code": 6008,
+      "name": "ExceedsRemaining",
+      "msg": "Fill is larger than what the vault holds"
+    },
+    {
+      "code": 6009,
+      "name": "PayAboveMax",
+      "msg": "Payment is above the taker's limit"
+    },
+    {
+      "code": 6010,
+      "name": "MakerUnderpaid",
+      "msg": "Maker received less than the order's price"
+    },
+    {
+      "code": 6011,
+      "name": "MathOverflow",
+      "msg": "Amount does not fit in the arithmetic"
+    }
+  ],
+  "types": [
+    {
+      "name": "Cancelled",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "order",
+            "type": "pubkey"
+          },
+          {
+            "name": "maker",
+            "type": "pubkey"
+          },
+          {
+            "name": "returned",
+            "docs": [
+              "What left the vault for the maker."
+            ],
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Filled",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "order",
+            "type": "pubkey"
+          },
+          {
+            "name": "maker",
+            "type": "pubkey"
+          },
+          {
+            "name": "taker",
+            "type": "pubkey"
+          },
+          {
+            "name": "give_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "get_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "give_amount",
+            "docs": [
+              "What left the vault."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "paid",
+            "docs": [
+              "What the taker sent."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "received",
+            "docs": [
+              "What the maker's balance rose by."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "give_remaining",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Order",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "maker",
+            "type": "pubkey"
+          },
+          {
+            "name": "give_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "get_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "id",
+            "type": "u64"
+          },
+          {
+            "name": "give_remaining",
+            "docs": [
+              "Vault balance when the order was last touched. The vault itself decides what can be filled."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "expires_at",
+            "docs": [
+              "Unix time after which fills are refused, or zero for no expiry."
+            ],
+            "type": "i64"
+          },
+          {
+            "name": "par_bps",
+            "type": "u32"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "vault_bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Placed",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "order",
+            "type": "pubkey"
+          },
+          {
+            "name": "maker",
+            "type": "pubkey"
+          },
+          {
+            "name": "give_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "get_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "id",
+            "type": "u64"
+          },
+          {
+            "name": "give_amount",
+            "docs": [
+              "What reached the vault, after any transfer fee."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "par_bps",
+            "type": "u32"
+          },
+          {
+            "name": "expires_at",
+            "type": "i64"
+          }
+        ]
+      }
+    }
+  ]
+}
