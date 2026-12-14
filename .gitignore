@@ -1,0 +1,14 @@
+node_modules
+target
+.anchor
+test-ledger
+.next
+dist
+out
+.vercel
+.env*
+!.env.example
+.local
+.keys
+*.log
+.DS_Store

@@ -1,0 +1,9 @@
+{
+  "name": "underpar",
+  "private": true,
+  "packageManager": "pnpm@10.30.3",
+  "scripts": {
+    "test:program": "anchor build --ignore-keys && cargo test",
+    "test:sdk": "pnpm --filter @underpar/sdk test"
+  }
+}
