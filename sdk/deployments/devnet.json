@@ -1,8 +1,17 @@
 {
   "cluster": "devnet",
   "rpcUrl": "https://api.devnet.solana.com",
-  "deployed": false,
-  "programId": null,
-  "lockedMint": null,
-  "publicMint": null
+  "deployed": true,
+  "programId": "BjsP6MNoKKJRx21pdukSMpExKLm1923vGLwnDeeMvYhj",
+  "upgradeAuthority": null,
+  "lockedMint": "8CAY6yuUpuPUfXbXJeMUL5oxSGxgGjCDoQqPJKGs5xEU",
+  "publicMint": "6NUzK4RHqE3mMLaNGAWh5PvEbBwkDwP3d1v1UVD3HCnV",
+  "mockIssuer": "5wN1jDQm7KomabHruLTMeYzYXRwA1sf3qBop3xLyybQh",
+  "tokenProgram": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "proof": {
+    "order": "JEHhJQkKciK5XgGP3s4cceAFfvbSSgkRo7VwphnbvTUh",
+    "place": "qguU5dcaYmEoA3pCqXE4V73WuG2wRD53rPFv1XARRKxyAKMfZY9W67f6RH1mEs1uLQZDwhJPerWdbYhkFj56NkJ",
+    "fill": "5Kpqf1xFqeRpAzSqjaWzuaoVoCHtR1XZNj5hAv7JT3jn77edMopBPmB6tVpeg6o5oEXyase1V635oSBL1RBHoLTF",
+    "cancel": "3HaHvxd3HTNnoe8S2k6KUvApFkot6ZZRYvQ11z9PCecc5oFXahUS2nGU94rNLEezNu9fop8gxvguJqYcvd8wxM7C"
+  }
 }

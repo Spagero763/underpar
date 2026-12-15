@@ -119,6 +119,10 @@ if exists "$PROGRAM_ID"; then
 else
   # with a buffer key of our own the CLI prints no recovery phrase, and a run that stops half way resumes here
   newkey "$KEYS/devnet-buffer.json"
+  # a public RPC drops most of an upload sent all at once, so a buffer left by an earlier run is filled slowly first
+  if exists "$(address "$KEYS/devnet-buffer.json")"; then
+    node sdk/scripts/buffer-upload.mjs "$RPC" target/deploy/underpar.so "$KEYS/devnet-buffer.json" "$PAYER"
+  fi
   # shellcheck disable=SC2086
   "$DEPLOYER" program deploy -u "$RPC" --keypair "$PAYER" --program-id "$PROGRAM_KEY" --buffer "$KEYS/devnet-buffer.json" \
     ${UNDERPAR_DEPLOY_FLAGS:-} target/deploy/underpar.so
