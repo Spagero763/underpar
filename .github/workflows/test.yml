@@ -1,0 +1,41 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @underpar/core test
+      - run: pnpm --filter @underpar/core typecheck
+      - run: pnpm test:sdk
+      - run: pnpm --filter app lint
+      - run: pnpm --filter app typecheck
+      - run: pnpm --filter app build
+        env:
+          UNDERPAR_OFFLINE: "1"
+
+  program:
+    runs-on: ubuntu-latest
+    env:
+      SOLANA_VERSION: 3.1.10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Install the Solana tools
+        run: |
+          sh -c "$(curl -sSfL https://release.anza.xyz/v${SOLANA_VERSION}/install)"
+          echo "$HOME/.local/share/solana/install/active_release/bin" >> "$GITHUB_PATH"
+      - run: cargo build-sbf --manifest-path programs/underpar/Cargo.toml
+      - run: cargo test

@@ -153,8 +153,12 @@ describe('SpaceX listing, 12 Jun 2026', () => {
 });
 
 describe('committed replays', () => {
-  it.each(COMPANIES)('rebuilds %s from the raw series and candles', (c) => {
-    expect(plain(replayFromFiles(c, snapshotSeries, snapshotCandles))).toEqual(plain(snapshotReplay(c)));
+  it('rebuilds the Anthropic replay from the raw series and candles', () => {
+    expect(plain(replayFromFiles('anthropic', snapshotSeries, snapshotCandles))).toEqual(plain(snapshotReplay('anthropic')));
+  });
+
+  it('rebuilds the SpaceX replay from the raw series and candles', () => {
+    expect(plain(replayFromFiles('spacex', snapshotSeries, snapshotCandles))).toEqual(plain(snapshotReplay('spacex')));
   });
 
   it('carries intraday candles through both listing days', () => {
