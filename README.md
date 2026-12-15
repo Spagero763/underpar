@@ -9,7 +9,7 @@ Underpar is a ledger of that gap and an order desk for it:
 - **The ledger** shows, for each token, what a sale really returns now, what the issuer's plan says the gap should be today, how far the market sits from the plan, and what the last listing did over the same stretch.
 - **Par orders** are an owner-less Solana program that lets a holder name a price as a share of par and wait for it, because the limit-order venues refuse these mints.
 
-Live: https://underpar.vercel.app
+Live: https://useunderpar.vercel.app
 
 ![The ledger](docs/ledger.png)
 
