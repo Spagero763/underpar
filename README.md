@@ -1,5 +1,7 @@
 # Underpar
 
+[![test](https://github.com/Spagero763/underpar/actions/workflows/test.yml/badge.svg)](https://github.com/Spagero763/underpar/actions/workflows/test.yml)
+
 Know what a locked share is worth.
 
 When a private company lists, the token that tracked its private shares does not jump to the price of the public share. The shares behind it are locked, the issuer swaps them on a published plan, and until that plan ends the token trades under the share. On 14 Dec 2026 one share-equivalent of the Anthropic token sold for 0.67 of a public Anthropic share on Solana.
@@ -31,7 +33,7 @@ Figures from the snapshot of 14 Dec 2026, which ships in `data/` and is what the
 
 Two more things the page does not let you skip:
 
-- **Buying the gap and shorting the share is not free money.** Held to 14 Dec, the pair ended ahead on 18 of 18 start days for SpaceX (median 20.4 points before funding and fees) and on 1 of 11 for Anthropic (median minus 7.5). Shorting the Anthropic share costs about 9% a year on the cheapest venue.
+- **Buying the gap and shorting the share is not free money.** Held to 14 Dec, the pair ended ahead on 18 of 18 start days for SpaceX (median 20.4 points before funding and fees) and on 1 of 11 for Anthropic (median minus 7.5). Shorting the Anthropic share cost 9.2% a year on the cheapest venue over the 20 days before the snapshot.
 - **Few people hold enough for this to matter.** 112,227 wallets hold the Anthropic token; 1,145 of them hold $100 or more. For SpaceX it is 695 of 9,296.
 
 Every figure on the page carries its source and the time it was read. Figures computed here are labelled Underpar.
@@ -115,7 +117,7 @@ pnpm --filter app typecheck
 pnpm --filter app build
 ```
 
-The program tests need Rust, the Solana CLI and Anchor 1.2.2. They run in LiteSVM on copies of the four mainnet mint accounts and the deployed Token-2022 binary, so the 1% fee, the share multiplier, the pause switch and the permanent delegate behave as they do on mainnet. `scripts/fetch-mainnet-fixtures.sh` refreshes the copies.
+All of these run on every push. The program tests need Rust, the Solana CLI and Anchor 1.2.2. They run in LiteSVM on copies of the four mainnet mint accounts and the deployed Token-2022 binary, so the 1% fee, the share multiplier, the pause switch and the permanent delegate behave as they do on mainnet. `scripts/fetch-mainnet-fixtures.sh` refreshes the copies.
 
 ### Orders on a local chain
 
