@@ -1,0 +1,244 @@
+.mech {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+.stage {
+  position: relative;
+  height: 352px;
+  margin-top: 32px;
+  border-top: 1.5px solid var(--ink);
+  container-type: inline-size;
+}
+.parLabel {
+  position: absolute;
+  top: -24px;
+  left: 0;
+  font-size: 12.5px;
+  font-stretch: 84%;
+  font-weight: 580;
+}
+
+.hang {
+  position: absolute;
+  top: 0;
+  left: 28%;
+  width: 44%;
+  display: flex;
+  justify-content: space-between;
+}
+.cord {
+  width: 1px;
+  background: var(--ink);
+}
+.shelf {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 22px;
+  min-height: 25px;
+  padding: 0 6px 2px;
+  border-bottom: 1.5px solid var(--ink);
+  display: flex;
+  align-items: flex-end;
+}
+.shelfLabel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  font-size: 12.5px;
+  font-stretch: 84%;
+  font-weight: 580;
+  text-align: center;
+  white-space: nowrap;
+}
+.pool {
+  position: absolute;
+  left: 28%;
+  width: 44%;
+  margin-top: 48px;
+  border-top: 1px dashed var(--live);
+  transform: translateY(26px);
+}
+.pool > span {
+  position: absolute;
+  top: 5px;
+  left: 0;
+  right: 0;
+  font-size: 12.5px;
+  font-stretch: 84%;
+  font-weight: 600;
+  text-align: center;
+  color: var(--live-text);
+  white-space: nowrap;
+}
+
+.station {
+  position: absolute;
+  bottom: 0;
+  display: grid;
+  gap: 4px;
+  padding-top: 8px;
+}
+.maker {
+  left: 0;
+  width: 44%;
+}
+.issuer {
+  left: 48%;
+  width: 18%;
+  justify-items: center;
+}
+.taker {
+  right: 0;
+  width: 26%;
+  justify-items: end;
+}
+.taker .row {
+  justify-content: flex-end;
+}
+.issuer .row {
+  justify-content: center;
+}
+.who {
+  margin-top: 2px;
+  padding-top: 6px;
+  width: 100%;
+  border-top: 1px solid var(--ink);
+  font-size: 13px;
+  font-stretch: 84%;
+  font-weight: 600;
+}
+.holds {
+  display: block;
+  min-height: 1.4em;
+  margin-top: 2px;
+  font-size: 12.5px;
+  font-weight: 400;
+  font-stretch: 100%;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.narrow {
+  display: none;
+}
+@container (max-width: 480px) {
+  .unit,
+  .wide {
+    display: none;
+  }
+  .narrow {
+    display: inline;
+  }
+}
+.shelfLabel .holds {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+}
+.taker .who {
+  text-align: right;
+}
+.issuer .who {
+  border-top-color: var(--rule-strong);
+  font-weight: 480;
+  color: var(--ink-3);
+  text-align: center;
+}
+
+.row {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  width: 100%;
+  height: 22px;
+}
+.chunk {
+  display: block;
+  flex: none;
+  width: max(2px, calc(var(--n) * 4cqw));
+  height: 22px;
+}
+.lock {
+  background: repeating-linear-gradient(90deg, var(--lock) 0 1px, transparent 1px 4px);
+  box-shadow: inset 0 0 0 1px var(--lock);
+}
+.share {
+  background: var(--ink);
+}
+.fee {
+  background: repeating-linear-gradient(-45deg, var(--ink) 0 1.5px, transparent 1.5px 4px);
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+
+.legend {
+  display: flex;
+  gap: 20px;
+  font-size: 12.5px;
+  font-stretch: 88%;
+  color: var(--ink-2);
+}
+.legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.legend i {
+  display: block;
+  width: 18px;
+  height: 10px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--ink);
+}
+.steps button {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 10px 0 8px;
+  border-top: 3px solid transparent;
+  margin-top: -1px;
+  font-size: 14.5px;
+  font-weight: 560;
+  font-stretch: 90%;
+  color: var(--ink-3);
+  text-align: left;
+  transition: color 0.15s, border-color 0.15s;
+}
+.steps button .mono {
+  font-size: 12px;
+}
+.steps button:hover {
+  color: var(--ink);
+}
+.steps .on {
+  color: var(--ink);
+  border-top-color: var(--live);
+}
+
+.text {
+  min-height: 7.5em;
+  max-width: 60ch;
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.text b {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+@media (max-width: 640px) {
+  .stage {
+    height: 320px;
+  }
+  .text {
+    min-height: 10.5em;
+  }
+}

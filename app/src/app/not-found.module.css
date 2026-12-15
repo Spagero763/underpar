@@ -1,0 +1,99 @@
+.lost {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 24px clamp(24px, 6vw, 96px);
+  min-height: calc(100dvh - var(--header-h) - 220px);
+  padding: 56px 0 96px var(--margin-col);
+}
+
+.chart {
+  position: relative;
+  min-height: 420px;
+  border-top: 1.5px solid var(--ink);
+}
+.parLabel {
+  position: absolute;
+  top: -26px;
+  left: 0;
+  font-size: 12.5px;
+  font-weight: 580;
+  font-stretch: 84%;
+}
+.line {
+  position: absolute;
+  top: 0;
+  left: 60px;
+  width: 1.25px;
+  height: calc(100% - 30px);
+  background: var(--lock);
+  transform-origin: top;
+  animation: drop 1.1s var(--spring-ease) both;
+}
+.weight {
+  position: absolute;
+  left: 49px;
+  bottom: 12px;
+  width: 23px;
+  height: 18px;
+  background: var(--lock);
+  clip-path: polygon(22% 0, 78% 0, 100% 100%, 0 100%);
+  animation: land 1.1s var(--spring-ease) both;
+}
+.floor {
+  position: absolute;
+  left: 84px;
+  bottom: 12px;
+  font-family: var(--font-mono), monospace;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+@keyframes drop {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes land {
+  from {
+    transform: translateY(calc(-420px + 42px));
+  }
+}
+
+.words {
+  align-self: center;
+  max-width: 560px;
+}
+.words h1 {
+  font-size: clamp(48px, 7vw, 104px);
+  font-weight: 520;
+}
+.words p {
+  margin-top: 24px;
+  font-size: 17px;
+  color: var(--ink-2);
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 760px) {
+  .lost {
+    grid-template-columns: 1fr;
+    padding-top: 48px;
+  }
+  .chart {
+    min-height: 200px;
+  }
+  @keyframes land {
+    from {
+      transform: translateY(-158px);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .line,
+  .weight {
+    animation: none;
+  }
+}

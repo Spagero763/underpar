@@ -12,3 +12,4 @@ out
 .keys
 *.log
 .DS_Store
+*.tsbuildinfo

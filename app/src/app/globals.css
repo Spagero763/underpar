@@ -1,0 +1,177 @@
+:root {
+  color-scheme: only light;
+
+  --ground: #e9f0e6;
+  --sheet: #f6faf3;
+  --rule: #c3d2c4;
+  --rule-strong: #8ea596;
+  --ink: #0b1e16;
+  --ink-2: #3f5449;
+  --ink-3: #566a5f;
+  --lock: #1d43d8;
+  --lock-tint: #d3ddf0;
+  --live: #e2540a;
+  --live-text: #a83e06;
+
+  --margin-col: 112px;
+  --side: 40px;
+  --gutter: 24px;
+  --max: 1320px;
+  --header-h: 64px;
+
+  --spring-ease: cubic-bezier(0.22, 0.9, 0.3, 1);
+}
+
+@media (max-width: 760px) {
+  :root {
+    --margin-col: 0px;
+    --side: 20px;
+    --gutter: 16px;
+    --header-h: 56px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: clip;
+  background: var(--ground);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header-h) + 24px);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-text), "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+  font-optical-sizing: auto;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+dl,
+dd,
+ol,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+svg {
+  display: block;
+}
+
+::selection {
+  background: var(--lock);
+  color: var(--sheet);
+}
+
+:focus-visible {
+  outline: 2px solid var(--live);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
+.display {
+  font-family: var(--font-display), Didot, Georgia, serif;
+  /* the display cut's hairlines vanish on a screen; hold the optical size down */
+  font-optical-sizing: none;
+  font-variation-settings: "opsz" 20;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+}
+
+.label {
+  font-stretch: 84%;
+  font-weight: 560;
+  font-size: 13px;
+  line-height: 1.25;
+  color: var(--ink-2);
+}
+
+.mono {
+  font-family: var(--font-mono), ui-monospace, "SF Mono", Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "zero" 0;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.measure {
+  max-width: 62ch;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

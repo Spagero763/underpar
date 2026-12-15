@@ -1,0 +1,42 @@
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: var(--ink);
+  color: var(--ground);
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 0.15s;
+}
+.skip:focus {
+  top: 12px;
+}
+
+.page {
+  position: relative;
+  max-width: calc(var(--max) + 2 * var(--side));
+  margin: 0 auto;
+  padding: 0 var(--side);
+}
+
+/* the ledger's margin: a double rule down the whole page */
+.page::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--side) + var(--margin-col) - 54px);
+  width: 4px;
+  border-left: 1px solid var(--rule);
+  border-right: 1px solid var(--rule);
+  pointer-events: none;
+}
+
+@media (max-width: 760px) {
+  .page::before {
+    left: 7px;
+    width: 3px;
+  }
+}

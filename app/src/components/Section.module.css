@@ -1,0 +1,89 @@
+.section {
+  position: relative;
+  padding: 0 0 clamp(88px, 11vw, 168px) var(--margin-col);
+}
+
+.rule {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  border-top: 1.5px solid var(--ink);
+}
+
+.head {
+  position: relative;
+  padding-top: 28px;
+  margin-bottom: clamp(32px, 4vw, 56px);
+}
+
+.folio {
+  position: absolute;
+  top: 18px;
+  left: calc(-1 * var(--margin-col));
+  width: calc(var(--margin-col) - 64px);
+  font-size: 30px;
+  line-height: 1;
+  font-style: italic;
+  color: var(--ink);
+}
+.folio span {
+  font-weight: 480;
+}
+
+.titleRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+
+.title {
+  font-size: clamp(40px, 5.6vw, 76px);
+  max-width: 15ch;
+  text-wrap: balance;
+}
+.title em {
+  font-style: italic;
+  font-weight: 460;
+}
+
+.aside {
+  padding-bottom: 8px;
+}
+
+.lede {
+  margin-top: 24px;
+  max-width: 62ch;
+  font-size: clamp(17px, 1.5vw, 20px);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.lede p + p {
+  margin-top: 0.7em;
+}
+.lede strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.body {
+  position: relative;
+}
+
+@media (max-width: 760px) {
+  .section {
+    padding-left: 0;
+  }
+  .folio {
+    position: static;
+    width: auto;
+    margin-bottom: 10px;
+    font-size: 22px;
+  }
+  .head {
+    padding-top: 20px;
+  }
+}

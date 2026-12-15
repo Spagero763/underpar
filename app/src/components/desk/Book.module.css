@@ -1,0 +1,124 @@
+.book {
+  position: relative;
+}
+.book svg {
+  overflow: visible;
+}
+
+.par {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+.spine {
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+.grid {
+  stroke: var(--rule);
+  stroke-width: 1;
+  stroke-dasharray: 2 4;
+}
+.axis {
+  font-family: var(--font-mono), monospace;
+  font-size: 11.5px;
+  fill: var(--ink-3);
+}
+.axisStrong,
+.side {
+  font-family: var(--font-text), sans-serif;
+  font-stretch: 84%;
+  font-weight: 580;
+  font-size: 12.5px;
+  fill: var(--ink);
+}
+.side {
+  font-weight: 480;
+  fill: var(--ink-2);
+}
+
+.markLive {
+  stroke: var(--live);
+  stroke-width: 1;
+  stroke-dasharray: 5 4;
+}
+.markInk {
+  stroke: var(--ink);
+  stroke-width: 1;
+  stroke-dasharray: 1 4;
+}
+.markLiveText,
+.markInkText {
+  font-family: var(--font-text), sans-serif;
+  font-stretch: 84%;
+  font-weight: 600;
+  font-size: 12.5px;
+  paint-order: stroke;
+  stroke: var(--ground);
+  stroke-width: 5px;
+}
+.markLiveText {
+  fill: var(--live-text);
+}
+.markInkText {
+  fill: var(--ink);
+}
+
+.ask {
+  stroke: var(--lock);
+  stroke-width: 1;
+}
+.bid {
+  fill: var(--sheet);
+  stroke: var(--ink);
+  stroke-width: 1.25;
+}
+.hit {
+  fill: transparent;
+}
+.plate {
+  fill: var(--ground);
+}
+.levelText {
+  font-family: var(--font-mono), monospace;
+  font-size: 12.5px;
+  font-weight: 500;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--ground);
+  stroke-width: 5px;
+}
+.pickable {
+  cursor: pointer;
+}
+.pickable:hover .ask,
+.pickable:hover .bid,
+.picked .ask,
+.picked .bid {
+  stroke: var(--live);
+  stroke-width: 2;
+}
+
+.empty {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(34ch, 80%);
+  padding: 10px 16px;
+  transform: translate(-50%, -30%);
+  background: var(--ground);
+  font-size: 14.5px;
+  line-height: 1.45;
+  text-align: center;
+  color: var(--ink-2);
+}
+/* On a narrow book the mark labels cross the middle, so the note sits under them. */
+@media (max-width: 560px) {
+  .empty {
+    top: auto;
+    right: 0;
+    bottom: 40px;
+    left: 52px;
+    width: auto;
+    transform: none;
+  }
+}

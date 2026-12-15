@@ -1,0 +1,201 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid transparent;
+  transition: background-color 0.25s, border-color 0.25s, backdrop-filter 0.25s;
+}
+.scrolled {
+  background: color-mix(in srgb, var(--ground) 76%, transparent);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3);
+  backdrop-filter: blur(14px) saturate(1.3);
+  border-bottom-color: var(--rule);
+}
+
+.inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  height: var(--header-h);
+  max-width: calc(var(--max) + 2 * var(--side));
+  margin: 0 auto;
+  padding: 0 var(--side);
+}
+
+.wordmark {
+  flex: none;
+  padding-top: 8px;
+  text-decoration: none;
+  font-size: 27px;
+  line-height: 1;
+}
+.wordmark span {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.nav {
+  display: flex;
+  gap: 28px;
+  padding-top: 16px;
+  font-size: 14.5px;
+  font-stretch: 90%;
+  font-weight: 520;
+  line-height: 1.2;
+}
+.nav a {
+  position: relative;
+  color: var(--ink-2);
+  text-decoration: none;
+  padding-bottom: 4px;
+  transition: color 0.15s;
+}
+.nav a::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -15px;
+  width: 1px;
+  height: 0;
+  background: var(--ink);
+  transition: height 0.22s var(--spring-ease);
+}
+.nav a:hover {
+  color: var(--ink);
+}
+.nav a:hover::before,
+.nav a:focus-visible::before {
+  height: 11px;
+}
+
+.right {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-left: auto;
+}
+
+.gauge {
+  display: flex;
+  gap: 20px;
+  text-decoration: none;
+  height: var(--header-h);
+  overflow: hidden;
+}
+.plumb {
+  display: flex;
+  gap: 4px;
+  align-items: flex-start;
+}
+.plumbLabel {
+  display: grid;
+  font-size: 11.5px;
+  line-height: 1.2;
+  color: var(--ink);
+  will-change: transform;
+}
+.plumbTicker {
+  font-stretch: 80%;
+  font-weight: 600;
+  font-size: 11px;
+  color: var(--ink-2);
+}
+
+.parLabel {
+  padding-top: 4px;
+  font-size: 11.5px;
+  font-stretch: 84%;
+  font-weight: 560;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.desk {
+  margin-top: 12px;
+  padding: 8px 16px 8px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--ground);
+  font-size: 14px;
+  font-weight: 600;
+  font-stretch: 90%;
+  line-height: 1.1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s, color 0.15s;
+}
+.desk:hover {
+  background: var(--live);
+  border-color: var(--live);
+  color: var(--ink);
+}
+.deskOn {
+  background: transparent;
+  color: var(--ink);
+}
+
+.menuBtn {
+  display: none;
+  width: 44px;
+  height: 44px;
+  margin: 4px -12px 0 0;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+}
+
+.sheet {
+  overflow: hidden;
+  border-top: 1px solid var(--rule);
+}
+.sheet ol {
+  padding: 8px var(--side) 24px;
+}
+.sheet a {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  align-items: baseline;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+  text-decoration: none;
+}
+.sheet a span:first-child {
+  font-size: 12px;
+  color: var(--ink-3);
+}
+.sheet a span:last-child {
+  font-size: 28px;
+}
+
+@media (max-width: 1100px) {
+  .nav {
+    display: none;
+  }
+  .menuBtn {
+    display: inline-flex;
+  }
+  .desk {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .inner {
+    gap: 16px;
+  }
+  .wordmark {
+    font-size: 23px;
+    padding-top: 8px;
+  }
+  .right {
+    gap: 12px;
+  }
+  .gauge {
+    gap: 12px;
+  }
+  .parLabel {
+    display: none;
+  }
+}

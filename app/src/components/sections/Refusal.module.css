@@ -1,0 +1,94 @@
+.refusal {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+.pick {
+  display: flex;
+}
+
+.slip {
+  display: grid;
+  min-width: 0;
+}
+.part {
+  padding: 16px 20px 16px;
+  border-bottom: 1px solid var(--rule);
+  min-width: 0;
+}
+.partHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 16px;
+  margin-bottom: 8px;
+  font-size: 12.5px;
+  color: var(--ink-2);
+}
+.partHead .mono {
+  overflow-wrap: anywhere;
+}
+.code {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.answer {
+  position: relative;
+  padding-left: 32px;
+  border-bottom-color: var(--ink);
+  border-top: 1px solid var(--ink);
+  margin-top: -1px;
+  min-height: 112px;
+}
+.answer::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 12px;
+  background: repeating-linear-gradient(-45deg, var(--ink) 0 2px, transparent 2px 5px);
+}
+.refused {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.accepted {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.waiting {
+  width: 100%;
+  height: 3.2em;
+  color: transparent;
+  background: repeating-linear-gradient(90deg, var(--rule) 0 1px, transparent 1px 4px);
+  user-select: none;
+}
+
+.control {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 20px;
+  padding: 12px 20px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-3);
+}
+.foot p {
+  flex: 1 1 240px;
+}
